@@ -522,10 +522,13 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": -1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.29,
         "tuning_profile": "",
         "via_diameter": 0.5,
-        "via_drill": 0.25
+        "via_drill": 0.25,
+        "diff_pair_width": 0.29,
+        "diff_pair_gap": 0.2,
+        "diff_pair_via_gap": 0.25
       }
     ],
     "meta": {
