@@ -1,0 +1,176 @@
+(footprint "Outline_SFP_USB3_MicroB"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Board outline (Edge.Cuts) for the USB2SFP Micro-B adapter. Origin = centre of the SFP mating edge, board extends to +X. 1.0 mm PCB.")
+	(property "Reference" "REF**"
+		(at 20 -1 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ae5a3d42-7f22-400a-ba43-15779af2a395")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Outline_SFP_USB3_MicroB"
+		(at 20 1 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "67247ee0-e0fe-4311-9093-6e7c5f7344f9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fa164359-6fce-424f-acb7-8e4ee1ef6977")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e7a2df4d-31b3-4d62-a200-54e610b8b727")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 0 -4.6)
+		(end 7.3 -4.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "ca1b504b-5d13-4f3b-a6e8-6d37fb26b6e5")
+	)
+	(fp_line
+		(start 0 4.6)
+		(end 0 -4.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "e5c1b765-4dd1-498f-bd45-92c6deccd79c")
+	)
+	(fp_line
+		(start 7.3 -4.6)
+		(end 8 -5.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "cc615cb3-4771-4cae-bca1-73a42201070f")
+	)
+	(fp_line
+		(start 7.3 4.6)
+		(end 0 4.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "e269ba79-ea1f-41ab-8ae8-d6f4d9ad3a79")
+	)
+	(fp_line
+		(start 8 -5.3)
+		(end 45.3 -5.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "cea5caeb-1aa9-4f00-80fc-b153b0247755")
+	)
+	(fp_line
+		(start 8 5.3)
+		(end 7.3 4.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "63359a81-d6b8-452d-870d-b169fe1aa221")
+	)
+	(fp_line
+		(start 45.3 -5.3)
+		(end 48 -8.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "820a9b18-3481-4515-b086-07ed3f471ed8")
+	)
+	(fp_line
+		(start 45.3 5.3)
+		(end 8 5.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "c527de42-d1b8-40eb-a0b3-bddd59044bc9")
+	)
+	(fp_line
+		(start 48 -8.6)
+		(end 58.2 -8.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "7812a846-fedd-49a8-ae62-8ca329c9f8f0")
+	)
+	(fp_line
+		(start 48 8.6)
+		(end 45.3 5.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "d8ab64fa-cd42-4c0b-9f7b-8fe6186b3aee")
+	)
+	(fp_line
+		(start 58.2 -8.6)
+		(end 58.2 8.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "efe19bac-6424-4ff6-89de-af38fae01410")
+	)
+	(fp_line
+		(start 58.2 8.6)
+		(end 48 8.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "5b0bbcde-24d2-4359-9877-e4446d7b2a1d")
+	)
+	(embedded_fonts no)
+)

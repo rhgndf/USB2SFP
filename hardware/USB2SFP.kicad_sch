@@ -442,262 +442,263 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "USB2SFP:HC-USB3.0-L1845-BF"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "HC-USB3.0-L1845-BF"
-				(at 0 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C7501849.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "HC-USB3.0-L1845-BF_0_1"
-				(rectangle
-					(start -16.5100 -17.7800)
-					(end -1.2700 17.7800)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at -19.05 15.24 0)
-					(length 2.54)
-					(name "SSTX+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -19.05 12.7 0)
-					(length 2.54)
-					(name "SSTX-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -19.05 7.62 0)
-					(length 2.54)
-					(name "SSRX+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -19.05 5.08 0)
-					(length 2.54)
-					(name "SSRX-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -19.05 0 0)
-					(length 2.54)
-					(name "D+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -19.05 -2.54 0)
-					(length 2.54)
-					(name "D-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -19.05 -7.62 0)
-					(length 2.54)
-					(name "VBUS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -19.05 -10.16 0)
-					(length 2.54)
-					(name "SHIELD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "SH"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -19.05 -12.7 0)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -19.05 -15.24 0)
-					(length 2.54)
-					(name "GND_DRAIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
+		(symbol
+		  "USB2SFP:HC-USB3.0-L1845-BF"
+		  (pin_names
+		    (offset 1.016)
+		  )
+		  (exclude_from_sim no)
+		  (in_bom yes)
+		  (on_board yes)
+		  (in_pos_files yes)
+		  (duplicate_pin_numbers_are_jumpers no)
+		  (property "Reference" "J"
+		    (at 0 20.32 0)
+		    (show_name no)
+		    (do_not_autoplace no)
+		    (effects
+		      (font
+		        (size 1.27 1.27)
+		      )
+		    )
+		  )
+		  (property "Value" "HC-USB3.0-L1845-BF"
+		    (at 0 -20.32 0)
+		    (show_name no)
+		    (do_not_autoplace no)
+		    (effects
+		      (font
+		        (size 1.27 1.27)
+		      )
+		    )
+		  )
+		  (property "Footprint" ""
+		    (at 0 0 0)
+		    (show_name no)
+		    (do_not_autoplace no)
+		    (hide yes)
+		    (effects
+		      (font
+		        (size 1.27 1.27)
+		      )
+		    )
+		  )
+		  (property "Datasheet" "https://www.lcsc.com/datasheet/C7501849.pdf"
+		    (at 0 0 0)
+		    (show_name no)
+		    (do_not_autoplace no)
+		    (hide yes)
+		    (effects
+		      (font
+		        (size 1.27 1.27)
+		      )
+		    )
+		  )
+		  (property "Description" ""
+		    (at 0 0 0)
+		    (show_name no)
+		    (do_not_autoplace no)
+		    (hide yes)
+		    (effects
+		      (font
+		        (size 1.27 1.27)
+		      )
+		    )
+		  )
+		  (symbol "HC-USB3.0-L1845-BF_0_1"
+		    (rectangle
+		      (start -16.5100 -17.7800)
+		      (end -1.2700 17.7800)
+		      (stroke
+		        (width 0.254)
+		        (type default)
+		      )
+		      (fill
+		        (type background)
+		      )
+		    )
+		    (pin passive line
+		      (at -19.05 15.24 0)
+		      (length 2.54)
+		      (name "SSTX+"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		      (number "6"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		    )
+		    (pin passive line
+		      (at -19.05 12.7 0)
+		      (length 2.54)
+		      (name "SSTX-"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		      (number "5"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		    )
+		    (pin passive line
+		      (at -19.05 7.62 0)
+		      (length 2.54)
+		      (name "SSRX-"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		      (number "8"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		    )
+		    (pin passive line
+		      (at -19.05 5.08 0)
+		      (length 2.54)
+		      (name "SSRX+"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		      (number "9"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		    )
+		    (pin passive line
+		      (at -19.05 0 0)
+		      (length 2.54)
+		      (name "D+"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		      (number "3"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		    )
+		    (pin passive line
+		      (at -19.05 -2.54 0)
+		      (length 2.54)
+		      (name "D-"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		      (number "2"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		    )
+		    (pin passive line
+		      (at -19.05 -7.62 0)
+		      (length 2.54)
+		      (name "VBUS"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		      (number "1"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		    )
+		    (pin passive line
+		      (at -19.05 -10.16 0)
+		      (length 2.54)
+		      (name "SHIELD"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		      (number "SH"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		    )
+		    (pin passive line
+		      (at -19.05 -12.7 0)
+		      (length 2.54)
+		      (name "GND"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		      (number "4"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		    )
+		    (pin passive line
+		      (at -19.05 -15.24 0)
+		      (length 2.54)
+		      (name "GND_DRAIN"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		      (number "7"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		    )
+		  )
+		  (embedded_fonts no)
 		)
 		(symbol "Device:C_Small"
 			(pin_numbers
@@ -1037,280 +1038,281 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "USB2SFP:XUBF-0830-0506"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "XUBF-0830-0506"
-				(at 0 -22.86 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C18202148.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "XUBF-0830-0506_0_1"
-				(rectangle
-					(start -16.5100 -20.3200)
-					(end -1.2700 17.7800)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at -19.05 15.24 0)
-					(length 2.54)
-					(name "SSTX+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -19.05 12.7 0)
-					(length 2.54)
-					(name "SSTX-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -19.05 7.62 0)
-					(length 2.54)
-					(name "SSRX+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -19.05 5.08 0)
-					(length 2.54)
-					(name "SSRX-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -19.05 0 0)
-					(length 2.54)
-					(name "D+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -19.05 -2.54 0)
-					(length 2.54)
-					(name "D-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -19.05 -5.08 0)
-					(length 2.54)
-					(name "ID"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -19.05 -10.16 0)
-					(length 2.54)
-					(name "VBUS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -19.05 -12.7 0)
-					(length 2.54)
-					(name "SHIELD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "SH"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -19.05 -15.24 0)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -19.05 -17.78 0)
-					(length 2.54)
-					(name "GND_DRAIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
+		(symbol
+		  "USB2SFP:XUBF-0830-0506"
+		  (pin_names
+		    (offset 1.016)
+		  )
+		  (exclude_from_sim no)
+		  (in_bom yes)
+		  (on_board yes)
+		  (in_pos_files yes)
+		  (duplicate_pin_numbers_are_jumpers no)
+		  (property "Reference" "J"
+		    (at 0 20.32 0)
+		    (show_name no)
+		    (do_not_autoplace no)
+		    (effects
+		      (font
+		        (size 1.27 1.27)
+		      )
+		    )
+		  )
+		  (property "Value" "XUBF-0830-0506"
+		    (at 0 -22.86 0)
+		    (show_name no)
+		    (do_not_autoplace no)
+		    (effects
+		      (font
+		        (size 1.27 1.27)
+		      )
+		    )
+		  )
+		  (property "Footprint" ""
+		    (at 0 0 0)
+		    (show_name no)
+		    (do_not_autoplace no)
+		    (hide yes)
+		    (effects
+		      (font
+		        (size 1.27 1.27)
+		      )
+		    )
+		  )
+		  (property "Datasheet" "https://www.lcsc.com/datasheet/C18202148.pdf"
+		    (at 0 0 0)
+		    (show_name no)
+		    (do_not_autoplace no)
+		    (hide yes)
+		    (effects
+		      (font
+		        (size 1.27 1.27)
+		      )
+		    )
+		  )
+		  (property "Description" ""
+		    (at 0 0 0)
+		    (show_name no)
+		    (do_not_autoplace no)
+		    (hide yes)
+		    (effects
+		      (font
+		        (size 1.27 1.27)
+		      )
+		    )
+		  )
+		  (symbol "XUBF-0830-0506_0_1"
+		    (rectangle
+		      (start -16.5100 -20.3200)
+		      (end -1.2700 17.7800)
+		      (stroke
+		        (width 0.254)
+		        (type default)
+		      )
+		      (fill
+		        (type background)
+		      )
+		    )
+		    (pin passive line
+		      (at -19.05 15.24 0)
+		      (length 2.54)
+		      (name "SSTX+"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		      (number "7"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		    )
+		    (pin passive line
+		      (at -19.05 12.7 0)
+		      (length 2.54)
+		      (name "SSTX-"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		      (number "6"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		    )
+		    (pin passive line
+		      (at -19.05 7.62 0)
+		      (length 2.54)
+		      (name "SSRX-"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		      (number "9"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		    )
+		    (pin passive line
+		      (at -19.05 5.08 0)
+		      (length 2.54)
+		      (name "SSRX+"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		      (number "10"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		    )
+		    (pin passive line
+		      (at -19.05 0 0)
+		      (length 2.54)
+		      (name "D+"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		      (number "3"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		    )
+		    (pin passive line
+		      (at -19.05 -2.54 0)
+		      (length 2.54)
+		      (name "D-"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		      (number "2"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		    )
+		    (pin passive line
+		      (at -19.05 -5.08 0)
+		      (length 2.54)
+		      (name "ID"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		      (number "4"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		    )
+		    (pin passive line
+		      (at -19.05 -10.16 0)
+		      (length 2.54)
+		      (name "VBUS"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		      (number "1"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		    )
+		    (pin passive line
+		      (at -19.05 -12.7 0)
+		      (length 2.54)
+		      (name "SHIELD"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		      (number "SH"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		    )
+		    (pin passive line
+		      (at -19.05 -15.24 0)
+		      (length 2.54)
+		      (name "GND"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		      (number "5"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		    )
+		    (pin passive line
+		      (at -19.05 -17.78 0)
+		      (length 2.54)
+		      (name "GND_DRAIN"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		      (number "8"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		    )
+		  )
+		  (embedded_fonts no)
 		)
 		(symbol "Device:R"
 			(pin_numbers
@@ -2186,6 +2188,105 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
 		(at 92.71 91.44)
@@ -2296,6 +2397,50 @@
 		(at 182.88 200.66)
 		(diameter 0)
 		(uuid "a9f573e5-0064-4e5c-b6f3-ef24a91d6439")
+	)
+	(no_connect
+		(at 85.09 81.28)
+		(uuid "0a4cd4e9-fa6f-4786-a565-ce9c465b94b8")
+	)
+	(no_connect
+		(at 85.09 83.82)
+		(uuid "16a392d8-d360-404f-863a-1cadf867aef9")
+	)
+	(no_connect
+		(at 85.09 88.9)
+		(uuid "9470af9d-1be4-43e0-b030-da848320078b")
+	)
+	(no_connect
+		(at 85.09 96.52)
+		(uuid "7d0cf465-bbb1-4776-9f4e-9001634dcd67")
+	)
+	(no_connect
+		(at 85.09 99.06)
+		(uuid "9ddaf533-6eaa-44cf-a0c0-fe110882a252")
+	)
+	(no_connect
+		(at 85.09 177.8)
+		(uuid "d7a4a7ab-d5f5-45fc-9d03-c23a033455d3")
+	)
+	(no_connect
+		(at 85.09 180.34)
+		(uuid "2f2440b1-9a71-4f0b-a87e-598cb8a2ad13")
+	)
+	(no_connect
+		(at 85.09 185.42)
+		(uuid "ce6224ea-bce8-4ca7-8b12-8869a35f5d24")
+	)
+	(no_connect
+		(at 85.09 193.04)
+		(uuid "2425d3a4-f73a-479e-99db-35c5ba485018")
+	)
+	(no_connect
+		(at 85.09 195.58)
+		(uuid "f3d4ad37-b18e-40a5-8e90-5c785a1d0fce")
+	)
+	(no_connect
+		(at 196.85 177.8)
+		(uuid "62f357d3-a032-45b8-979d-d4747d3de1a5")
 	)
 	(wire
 		(pts
@@ -2906,6 +3051,39 @@
 		)
 		(uuid "5f648b48-6e18-46cc-a455-3081f9ce0a25")
 	)
+	(text "USB2SFP  -  USB 3.0 (5 Gbps) on FPGA GTX transceivers through an SFP cage"
+		(at 40 25 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "4ab94892-b1bd-4d2e-ba67-1de1cd42c35f")
+	)
+	(text "VARIANT A  -  SFP module edge  <->  USB 3.0 Type-B (HC-USB3.0-L1845-BF, C7501849)"
+		(at 40 45 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "e046e06e-9fc1-499d-a235-7896cda48f5c")
+	)
+	(text "VARIANT B  -  SFP module edge  <->  USB 3.0 Micro-B (XUBF-0830-0506, C18202148)"
+		(at 40 141.5 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "118fd42f-7940-47a5-9da2-634f165e3414")
+	)
 	(label "A_TD_P"
 		(at 93.98 60.96 0)
 		(effects
@@ -2956,16 +3134,6 @@
 		)
 		(uuid "b7a17d86-04e0-4f8f-9dfb-c0e495b0425e")
 	)
-	(label "A_SSRX_P"
-		(at 149.86 68.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8c0eec76-6dac-42d9-a47b-c6c5bcc1a891")
-	)
 	(label "A_RD_N"
 		(at 93.98 71.12 0)
 		(effects
@@ -2975,16 +3143,6 @@
 			(justify left bottom)
 		)
 		(uuid "e3e2660c-521f-4a1c-b524-9bb33f9fde65")
-	)
-	(label "A_SSRX_N"
-		(at 149.86 71.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cdf0ceff-01e3-44cd-a8c9-5b6e7eedb753")
 	)
 	(label "A_TX_FAULT"
 		(at 93.98 76.2 0)
@@ -3096,16 +3254,6 @@
 		)
 		(uuid "6a5211a0-7753-4d45-89c4-27aaf4040dee")
 	)
-	(label "B_SSRX_P"
-		(at 149.86 165.1 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9becc530-01d2-4a6f-a24e-1377a5bb3006")
-	)
 	(label "B_RD_N"
 		(at 93.98 167.64 0)
 		(effects
@@ -3115,16 +3263,6 @@
 			(justify left bottom)
 		)
 		(uuid "c09eb7e8-56ab-4f7d-9e51-bde58a6d3798")
-	)
-	(label "B_SSRX_N"
-		(at 149.86 167.64 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "83b9dd9f-b974-4a74-8b85-ee246ef2dfef")
 	)
 	(label "B_TX_FAULT"
 		(at 93.98 172.72 0)
@@ -3186,70 +3324,61 @@
 		)
 		(uuid "bc4f1731-73db-462a-a9ad-a7329a3be9e9")
 	)
+	(label "A_SSRX_N"
+		(at 149.86 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0a0f2930-c8b3-496e-a939-4cc670b13712")
+	)
+	(label "A_SSRX_P"
+		(at 149.86 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bc942b20-924a-4184-a8fa-44827f508e40")
+	)
+	(label "B_SSRX_N"
+		(at 149.86 165.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1fad9fad-b42b-45d9-9532-eb3299f13e12")
+	)
+	(label "B_SSRX_P"
+		(at 149.86 167.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "06feb2c6-6dee-4545-b673-61825adfa989")
+	)
 	
-  (no_connect
-    (at 85.09 81.28)
-    (uuid "0a4cd4e9-fa6f-4786-a565-ce9c465b94b8")
-  )
-  (no_connect
-    (at 85.09 83.82)
-    (uuid "16a392d8-d360-404f-863a-1cadf867aef9")
-  )
-  (no_connect
-    (at 85.09 88.9)
-    (uuid "9470af9d-1be4-43e0-b030-da848320078b")
-  )
-  (no_connect
-    (at 85.09 96.52)
-    (uuid "7d0cf465-bbb1-4776-9f4e-9001634dcd67")
-  )
-  (no_connect
-    (at 85.09 99.06)
-    (uuid "9ddaf533-6eaa-44cf-a0c0-fe110882a252")
-  )
-  (no_connect
-    (at 85.09 177.8)
-    (uuid "d7a4a7ab-d5f5-45fc-9d03-c23a033455d3")
-  )
-  (no_connect
-    (at 85.09 180.34)
-    (uuid "2f2440b1-9a71-4f0b-a87e-598cb8a2ad13")
-  )
-  (no_connect
-    (at 85.09 185.42)
-    (uuid "ce6224ea-bce8-4ca7-8b12-8869a35f5d24")
-  )
-  (no_connect
-    (at 85.09 193.04)
-    (uuid "2425d3a4-f73a-479e-99db-35c5ba485018")
-  )
-  (no_connect
-    (at 85.09 195.58)
-    (uuid "f3d4ad37-b18e-40a5-8e90-5c785a1d0fce")
-  )
-  (no_connect
-    (at 196.85 177.8)
-    (uuid "62f357d3-a032-45b8-979d-d4747d3de1a5")
-  )
-  (text "USB2SFP  -  USB 3.0 (5 Gbps) on FPGA GTX transceivers through an SFP cage"
-    (at 40 25 0)
-    (effects (font (size 3 3) (bold yes)) (justify left top))
-    (uuid "4ab94892-b1bd-4d2e-ba67-1de1cd42c35f")
-  )
-  (text "VARIANT A  -  SFP module edge  <->  USB 3.0 Type-B (HC-USB3.0-L1845-BF, C7501849)"
-    (at 40 45 0)
-    (effects (font (size 2 2) (bold yes)) (justify left top))
-    (uuid "e046e06e-9fc1-499d-a235-7896cda48f5c")
-  )
-  (text "VARIANT B  -  SFP module edge  <->  USB 3.0 Micro-B (XUBF-0830-0506, C18202148)"
-    (at 40 141.5 0)
-    (effects (font (size 2 2) (bold yes)) (justify left top))
-    (uuid "118fd42f-7940-47a5-9da2-634f165e3414")
-  )
-  (text "NOTES\n\n1. Passive adapter. The FPGA is the USB device (upstream-facing port):\n   SFP TD+/-  (FPGA GTX TX)  ->  100 nF  ->  USB SSTX+/-\n   USB SSRX+/- ->  330 nF  ->  SFP RD+/-  (FPGA GTX RX)\n   RX caps are optional per USB 3.x (297..363 nF); fit 0R if the\n   host board already AC-couples RD+/-.\n\n2. SuperSpeed pair polarity may be swapped in layout to avoid\n   crossings - USB 3 receivers detect and correct inversion\n   (GTX: RXPOLARITY). See PCB / README for the as-routed polarity.\n\n3. USB 2.0 D+/D- are optional. Close JPx1/JPx2 to bring them to\n   TX_FAULT (pin 2) / TX_DISABLE (pin 3) for a full-speed soft PHY.\n   Leave open for SuperSpeed-only use.\n\n4. MOD_DEF0 and LOS are grounded: module present, signal OK.\n   VccT/VccR (3.3 V) are unused. VBUS only drives the LED / TP.\n\n5. Shield is tied to GND through 1M || 4.7 nF.\n\n6. PCB: 1.0 mm thick, ENIG or hard gold fingers, 0.3 mm x 45 deg\n   bevel on the SFP edge. SS pairs 90 ohm differential.\n   Both variants are in one PCB file, joined by a break-off tab."
+  (text "NOTES\n\n1. Passive adapter. The FPGA is the USB device (upstream-facing port):\n   SFP TD+/-  (FPGA GTX TX)  ->  100 nF  ->  USB SSTX+/-\n   USB SSRX-/+ ->  330 nF  ->  SFP RD+/-  (FPGA GTX RX)\n   The caps are the AC coupling the SFP MSA expects inside a module.\n\n2. RX POLARITY IS INVERTED ON PURPOSE (RD+ = SSRX-, RD- = SSRX+)\n   so the pairs route without crossing. USB 3 receivers must detect\n   and correct inversion (GTX: RXPOLARITY = 1). TX is not inverted.\n\n3. USB 2.0 D+/D- are optional. Close JPx1/JPx2 to bring them to\n   TX_FAULT (pin 2) / TX_DISABLE (pin 3) for a full-speed soft PHY.\n   Leave open for SuperSpeed-only use (TX_FAULT then reads high\n   through the host pull-up; ignore it in the FPGA).\n\n4. MOD_DEF0 and LOS are grounded: module present, signal OK.\n   VccT/VccR (3.3 V) are unused. VBUS only drives the LED / TP.\n\n5. Shield is tied to GND through 1M || 4.7 nF.\n\n6. PCB: 4 layers, 1.0 mm thick, ENIG (or hard gold) fingers with\n   bevel on the SFP edge. SS pairs 90 ohm differential.\n   The two variants are two separate boards in one PCB file.\n\n7. H1..H4: M2 x 6 screw + M2 nut clamp the printed SFP shell\n   (see mechanical/)."
     (at 235 45 0)
     (effects (font (size 1.8 1.8)) (justify left top))
-    (uuid "7ab876b6-196b-4fa5-9b60-0afe5a68156c")
+    (uuid "96863144-1ad7-4adb-a11c-bd8e30b97a54")
+  )
+  (text "Shell screws (M2 x 6 + nut)"
+    (at 203 108.5 0)
+    (effects (font (size 1.27 1.27)) (justify left top))
+    (uuid "0aa6d4e9-3ccc-4ce9-a60b-cb504e8574a6")
+  )
+  (text "Shell screws (M2 x 6 + nut)"
+    (at 203 205 0)
+    (effects (font (size 1.27 1.27)) (justify left top))
+    (uuid "97ad54fd-5840-4350-8aca-782dd2c3e688")
   )(symbol
 		(lib_id "USB2SFP:SFP_Module_Edge")
 		(at 63.5 88.9 0)
@@ -3301,15 +3430,6 @@
 				)
 			)
 		)
-		(instances
-			(project "USB2SFP"
-				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
-					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" ""
 			(at 63.5 88.9 0)
 			(hide yes)
@@ -3327,7 +3447,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "USB2SFP"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "USB2SFP:HC-USB3.0-L1845-BF")
 		(at 215.9 76.2 0)
@@ -3379,15 +3508,6 @@
 				)
 			)
 		)
-		(instances
-			(project "USB2SFP"
-				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
-					(reference "J2")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C7501849"
 			(at 215.9 76.2 0)
 			(hide yes)
@@ -3405,7 +3525,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "USB2SFP"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 121.92 60.96 90)
@@ -3459,15 +3588,6 @@
 				)
 			)
 		)
-		(instances
-			(project "USB2SFP"
-				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
-					(reference "C1")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C1525"
 			(at 121.92 60.96 0)
 			(hide yes)
@@ -3485,7 +3605,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "USB2SFP"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 134.62 63.5 90)
@@ -3539,15 +3668,6 @@
 				)
 			)
 		)
-		(instances
-			(project "USB2SFP"
-				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
-					(reference "C2")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C1525"
 			(at 134.62 63.5 0)
 			(hide yes)
@@ -3565,7 +3685,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "USB2SFP"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 121.92 68.58 90)
@@ -3619,15 +3748,6 @@
 				)
 			)
 		)
-		(instances
-			(project "USB2SFP"
-				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
-					(reference "C3")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C107013"
 			(at 121.92 68.58 0)
 			(hide yes)
@@ -3645,7 +3765,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "USB2SFP"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 134.62 71.12 90)
@@ -3699,15 +3828,6 @@
 				)
 			)
 		)
-		(instances
-			(project "USB2SFP"
-				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
-					(reference "C4")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C107013"
 			(at 134.62 71.12 0)
 			(hide yes)
@@ -3725,12 +3845,21 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "USB2SFP"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
 		(at 121.92 76.2 0)
 		(unit 1)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(uuid "b5bbfc0a-b584-4bdb-aa79-cca0cac18805")
@@ -3752,7 +3881,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm"
 			(at 121.92 76.2 0)
 			(hide yes)
 			(effects
@@ -3792,7 +3921,7 @@
 		(lib_id "Jumper:SolderJumper_2_Open")
 		(at 134.62 78.74 0)
 		(unit 1)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(uuid "b86b3ca7-f2d5-43db-a951-762a5a9c5529")
@@ -3814,7 +3943,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm"
 			(at 134.62 78.74 0)
 			(hide yes)
 			(effects
@@ -3854,7 +3983,7 @@
 		(lib_id "USB2SFP:SFP_Module_Edge")
 		(at 63.5 185.42 0)
 		(unit 1)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(uuid "cf04afe5-88b8-4adb-91b5-023bf5ba7ae8")
@@ -3901,15 +4030,6 @@
 				)
 			)
 		)
-		(instances
-			(project "USB2SFP"
-				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
-					(reference "J3")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" ""
 			(at 63.5 185.42 0)
 			(hide yes)
@@ -3927,7 +4047,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "USB2SFP"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "USB2SFP:XUBF-0830-0506")
 		(at 215.9 172.72 0)
@@ -3979,15 +4108,6 @@
 				)
 			)
 		)
-		(instances
-			(project "USB2SFP"
-				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
-					(reference "J4")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C18202148"
 			(at 215.9 172.72 0)
 			(hide yes)
@@ -4005,7 +4125,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "USB2SFP"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 121.92 157.48 90)
@@ -4059,15 +4188,6 @@
 				)
 			)
 		)
-		(instances
-			(project "USB2SFP"
-				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
-					(reference "C11")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C1525"
 			(at 121.92 157.48 0)
 			(hide yes)
@@ -4085,7 +4205,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "USB2SFP"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 134.62 160.02 90)
@@ -4139,15 +4268,6 @@
 				)
 			)
 		)
-		(instances
-			(project "USB2SFP"
-				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
-					(reference "C12")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C1525"
 			(at 134.62 160.02 0)
 			(hide yes)
@@ -4165,7 +4285,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "USB2SFP"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 121.92 165.1 90)
@@ -4219,15 +4348,6 @@
 				)
 			)
 		)
-		(instances
-			(project "USB2SFP"
-				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
-					(reference "C13")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C107013"
 			(at 121.92 165.1 0)
 			(hide yes)
@@ -4245,7 +4365,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "USB2SFP"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 134.62 167.64 90)
@@ -4299,15 +4428,6 @@
 				)
 			)
 		)
-		(instances
-			(project "USB2SFP"
-				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
-					(reference "C14")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C107013"
 			(at 134.62 167.64 0)
 			(hide yes)
@@ -4325,12 +4445,21 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "USB2SFP"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
 		(at 121.92 172.72 0)
 		(unit 1)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(uuid "f302a189-e5c9-4e53-8c44-697183178f32")
@@ -4352,7 +4481,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm"
 			(at 121.92 172.72 0)
 			(hide yes)
 			(effects
@@ -4392,7 +4521,7 @@
 		(lib_id "Jumper:SolderJumper_2_Open")
 		(at 134.62 175.26 0)
 		(unit 1)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(uuid "9f70c9fb-ced6-42ba-8549-09591b4bbbc8")
@@ -4414,7 +4543,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm"
 			(at 134.62 175.26 0)
 			(hide yes)
 			(effects
@@ -4503,15 +4632,6 @@
 				)
 			)
 		)
-		(instances
-			(project "USB2SFP"
-				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
-					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C26083"
 			(at 179.07 97.79 0)
 			(hide yes)
@@ -4529,7 +4649,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "USB2SFP"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 186.69 97.79 0)
@@ -4583,15 +4712,6 @@
 				)
 			)
 		)
-		(instances
-			(project "USB2SFP"
-				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
-					(reference "C5")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C1538"
 			(at 186.69 97.79 0)
 			(hide yes)
@@ -4609,12 +4729,21 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "USB2SFP"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 172.72 83.82 0)
 		(unit 1)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(uuid "9ec9ee25-4761-4ee7-9428-484f94ab20ab")
@@ -4725,15 +4854,6 @@
 				)
 			)
 		)
-		(instances
-			(project "USB2SFP"
-				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
-					(reference "R1")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C11702"
 			(at 165.1 90.17 0)
 			(hide yes)
@@ -4751,7 +4871,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "USB2SFP"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:LED")
 		(at 165.1 97.79 90)
@@ -4816,15 +4945,6 @@
 				)
 			)
 		)
-		(instances
-			(project "USB2SFP"
-				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
-					(reference "D1")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C2286"
 			(at 165.1 97.79 0)
 			(hide yes)
@@ -4842,7 +4962,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "USB2SFP"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 179.07 196.85 0)
@@ -4896,15 +5025,6 @@
 				)
 			)
 		)
-		(instances
-			(project "USB2SFP"
-				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
-					(reference "R12")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C26083"
 			(at 179.07 196.85 0)
 			(hide yes)
@@ -4922,7 +5042,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "USB2SFP"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "R12")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 186.69 196.85 0)
@@ -4976,15 +5105,6 @@
 				)
 			)
 		)
-		(instances
-			(project "USB2SFP"
-				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
-					(reference "C15")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C1538"
 			(at 186.69 196.85 0)
 			(hide yes)
@@ -5002,12 +5122,21 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "USB2SFP"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "C15")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 172.72 182.88 0)
 		(unit 1)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(uuid "90f01c71-9da7-4621-bb93-8c2dd9433585")
@@ -5118,15 +5247,6 @@
 				)
 			)
 		)
-		(instances
-			(project "USB2SFP"
-				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
-					(reference "R11")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C11702"
 			(at 165.1 189.23 0)
 			(hide yes)
@@ -5144,7 +5264,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "USB2SFP"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:LED")
 		(at 165.1 196.85 90)
@@ -5209,15 +5338,6 @@
 				)
 			)
 		)
-		(instances
-			(project "USB2SFP"
-				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
-					(reference "D2")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C2286"
 			(at 165.1 196.85 0)
 			(hide yes)
@@ -5235,7 +5355,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "USB2SFP"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 92.71 121.92 0)
@@ -5780,6 +5909,246 @@
 			(project "USB2SFP"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 208.28 116.84 0)
+		(unit 1)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "816a9496-a0c2-4799-8509-e4cebf0e26a2")
+		(property "Reference" "H1"
+			(at 208.28 112.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M2"
+			(at 208.28 114.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+			(at 208.28 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 208.28 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "USB2SFP"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 220.98 116.84 0)
+		(unit 1)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "c9fffddf-4476-47c9-b164-fef212f0885a")
+		(property "Reference" "H2"
+			(at 220.98 112.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M2"
+			(at 220.98 114.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+			(at 220.98 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 220.98 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 220.98 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "USB2SFP"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 208.28 213.36 0)
+		(unit 1)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "a61402cf-c70d-4c37-9544-f8dd48a8af1b")
+		(property "Reference" "H3"
+			(at 208.28 208.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M2"
+			(at 208.28 210.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+			(at 208.28 213.36 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 213.36 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 208.28 213.36 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "USB2SFP"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 220.98 213.36 0)
+		(unit 1)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "fa63b45e-b34a-4f83-ad20-4bc1f03e87de")
+		(property "Reference" "H4"
+			(at 220.98 208.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M2"
+			(at 220.98 210.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+			(at 220.98 213.36 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 220.98 213.36 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 220.98 213.36 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "USB2SFP"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "H4")
 					(unit 1)
 				)
 			)
