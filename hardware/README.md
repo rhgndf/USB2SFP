@@ -17,8 +17,8 @@ KiCad 10 project: `USB2SFP.kicad_pro`.
 | TD+ / TD- (18 / 19) | SSTX+ / SSTX- | 100 nF |
 | RD+ / RD- (13 / 12) | SSRX- / SSRX+ | 330 nF, polarity swapped on purpose: set GTX `RXPOLARITY = 1` |
 | TxFault (2) / TxDisable (3) | D+ / D- | Solder jumpers, open by default. These are plain FPGA I/O, not GTX |
-| VeeT / VeeR | GND | |
-| VccT / VccR, MOD-DEF, Rate Select, LOS | not connected | VBUS is not tied to the SFP 3.3 V rail |
+| VeeT / VeeR, MOD-DEF(0), LOS | GND | Module present, signal OK |
+| VccT / VccR, MOD-DEF(1/2), Rate Select | not connected | VBUS is not tied to the SFP 3.3 V rail |
 
 VBUS only feeds a test point and an LED. The USB shield goes to GND through 1 MOhm || 4.7 nF.
 
