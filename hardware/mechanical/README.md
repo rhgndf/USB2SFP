@@ -2,15 +2,13 @@
 
 `sfp_shell.py` (CadQuery) generates a two-part shell that fills the SFP cage around the
 adapter PCB, so the board sits at the right height and does not shake. It covers nothing
-outside the cage, so the same two parts fit both boards. Outputs are in `out/`:
+outside the cage, so it clears either USB connector. Outputs are in `out/`:
 
 | File | Use |
 |---|---|
 | `sfp_shell_top.stl`, `sfp_shell_bottom.stl` | Print these (already in print orientation) |
 | `sfp_shell_top.step`, `sfp_shell_bottom.step` | Editable CAD |
-| `sfp_shell_<variant>_assembly.step`, `.svg` | Shell + PCB outline, for checking fit |
-
-`<variant>` is `typeB` (HC-USB3.0-L1845-BF board) or `microB` (XUBF-0830-0506 board).
+| `sfp_shell_assembly.step`, `.svg` | Shell + PCB outline, for checking fit |
 
 Regenerate: `uvx --from cadquery python sfp_shell.py`
 
@@ -20,7 +18,7 @@ Per module: 2 x M2 x 6 cap-head screws, 2 x M2 hex nuts.
 
 1. Press the nuts into the hex pockets on the outside of the bottom plate.
 2. Lay the PCB on the bottom plate, bottom side (pins 1-10) down.
-3. Put the top shell on. Its two bosses clamp the PCB around H1/H2 (H3/H4 on the Micro-B board).
+3. Put the top shell on. Its two bosses clamp the PCB around H1/H2.
 4. Screw through the top shell and PCB into the nuts. The heads sit flush in the counterbores.
 
 ## Dimensions (INF-8074i Table 1)

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Printable SFP module shell for the USB2SFP adapter boards.
+"""Printable SFP module shell for the USB2SFP adapter board.
 
 Only fills the SFP cage so the PCB sits at the right height and does not move; nothing
-outside the cage is covered, so the same two parts fit both board variants.
+outside the cage is covered, so it clears either USB connector.
 
 Run:  uvx --from cadquery python sfp_shell.py     (writes ./out/*.step, *.stl, *.svg)
 
@@ -46,15 +46,15 @@ BOSS_D = 4.4
 LIP_T, LIP_H = 1.0, 1.0   # stop lip at the cage mouth: thickness in X (PCB widens after it), overhang
 Z_PCB_TOP = N_PCB_Z + P_PCB_T
 
-PCB_X_END = {"typeB": 66.7, "microB": 58.2}   # only used to draw the assemblies
+PCB_X_END = 66.7   # only used to draw the assembly
 
 
 def box(x0, x1, y0, y1, z0, z1):
     return cq.Workplane("XY").box(x1 - x0, y1 - y0, z1 - z0, centered=False).translate((x0, y0, z0))
 
 
-def pcb(v):
-    x_end = PCB_X_END[v]
+def pcb():
+    x_end = PCB_X_END
     pts = [(0, -4.6), (7.3, -4.6), (8, -5.3), (45.3, -5.3), (48, -8.6), (x_end, -8.6),
            (x_end, 8.6), (48, 8.6), (45.3, 5.3), (8, 5.3), (7.3, 4.6), (0, 4.6)]
     b = cq.Workplane("XY").polyline(pts).close().extrude(P_PCB_T).translate((0, 0, N_PCB_Z))
@@ -113,19 +113,18 @@ def main():
     # STLs in print orientation: top roof-down, bottom inner-face-down
     cq.exporters.export(t.rotate((0, 0, 0), (1, 0, 0), 180), str(out / "sfp_shell_top.stl"), tolerance=0.02)
     cq.exporters.export(b.rotate((0, 0, 0), (1, 0, 0), 180), str(out / "sfp_shell_bottom.stl"), tolerance=0.02)
-    for v in PCB_X_END:
-        board = pcb(v)
-        for name, part in (("top", t), ("bottom", b)):
-            vol = part.intersect(board).val().Volume()
-            assert vol < 1e-3, f"{v}: {name}/pcb interfere ({vol:.3f} mm3)"
-        print(f"{v}: no interference")
-        asm = cq.Assembly()
-        asm.add(b, name="bottom", color=cq.Color(0.2, 0.2, 0.2))
-        asm.add(board, name="pcb", color=cq.Color(0.1, 0.5, 0.2))
-        asm.add(t, name="top", color=cq.Color(0.8, 0.8, 0.8))
-        asm.save(str(out / f"sfp_shell_{v}_assembly.step"))
-        cq.exporters.export(t.union(b).union(board), str(out / f"sfp_shell_{v}_assembly.svg"),
-                            opt=dict(projectionDir=(-1, -1, 0.7), width=900, height=500, showAxes=False))
+    board = pcb()
+    for name, part in (("top", t), ("bottom", b)):
+        vol = part.intersect(board).val().Volume()
+        assert vol < 1e-3, f"{name}/pcb interfere ({vol:.3f} mm3)"
+    print("pcb: no interference")
+    asm = cq.Assembly()
+    asm.add(b, name="bottom", color=cq.Color(0.2, 0.2, 0.2))
+    asm.add(board, name="pcb", color=cq.Color(0.1, 0.5, 0.2))
+    asm.add(t, name="top", color=cq.Color(0.8, 0.8, 0.8))
+    asm.save(str(out / "sfp_shell_assembly.step"))
+    cq.exporters.export(t.union(b).union(board), str(out / "sfp_shell_assembly.svg"),
+                        opt=dict(projectionDir=(-1, -1, 0.7), width=900, height=500, showAxes=False))
 
 
 if __name__ == "__main__":

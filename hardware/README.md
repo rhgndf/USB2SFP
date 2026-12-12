@@ -1,21 +1,23 @@
 # USB2SFP hardware
 
-Passive adapters that plug into an SFP cage and bring the FPGA GTX pair out as a USB 3 SuperSpeed port.
+Passive adapter that plugs into an SFP cage and brings the FPGA GTX pair out as a USB 3 SuperSpeed port.
 KiCad 10 project: `USB2SFP.kicad_pro`.
 
-`USB2SFP.kicad_pcb` holds two independent 4-layer, 1.0 mm boards:
+One 4-layer, 1.0 mm board takes either USB connector. Fit one connector and its four coupling caps:
 
-| Board | Refs | USB connector | LCSC |
-|---|---|---|---|
-| USB2SFP-B (top) | J1, J2, C1-C5, R1-R2, D1, JP1-JP2, H1-H2 | HC-USB3.0-L1845-BF, USB 3.0 Type-B, THT | C7501849 |
-| USB2SFP-uB (bottom) | J3, J4, C11-C15, R11-R12, D2, JP11-JP12, H3-H4 | XUBF-0830-0506, USB 3.0 Micro-B, SMD | C18202148 |
+| Option | Fit | Leave empty | USB connector | LCSC |
+|---|---|---|---|---|
+| Micro-B, top side, all SMT | J4, C11-C14 | J2, C1-C4 | XUBF-0830-0506, USB 3.0 Micro-B | C18202148 |
+| Type-B, bottom side, hand-soldered | J2, C1-C4 | J4, C11-C14 | HC-USB3.0-L1845-BF, USB 3.0 Type-B, THT | C7501849 |
+
+Everything else (C5, R1, R2, D1, JP1, JP2) is on top and common to both. Each cap of one option shares its SFP-side pad with the matching cap of the other, so the unused SuperSpeed branch ends at an empty 0402 pad instead of a stub. Never fit both sets of caps.
 
 ## Signals
 
 | SFP pin | USB pin | Via |
 |---|---|---|
-| TD+ / TD- (18 / 19) | SSTX+ / SSTX- | 100 nF |
-| RD+ / RD- (13 / 12) | SSRX- / SSRX+ | 330 nF, polarity swapped on purpose: set GTX `RXPOLARITY = 1` |
+| TD+ / TD- (18 / 19) | SSTX | 100 nF. Micro-B: straight. Type-B: inverted (TD+ = SSTX-) |
+| RD+ / RD- (13 / 12) | SSRX | 330 nF. Micro-B: inverted (RD+ = SSRX-), set GTX `RXPOLARITY = 1`. Type-B: straight, `RXPOLARITY = 0` |
 | TxFault (2) / TxDisable (3) | D+ / D- | Solder jumpers, open by default. These are plain FPGA I/O, not GTX |
 | VeeT / VeeR, MOD-DEF(0), LOS | GND | Module present, signal OK |
 | VccT / VccR, MOD-DEF(1/2), Rate Select | not connected | VBUS is not tied to the SFP 3.3 V rail |
@@ -26,12 +28,15 @@ VBUS only feeds a test point and an LED. The USB shield goes to GND through 1 MO
 
 - Order 1.0 mm thickness, ENIG or hard gold, with a 0.3 mm x 45 deg bevel on the SFP edge (INF-8074 Fig. 2).
 - The SuperSpeed pairs are 0.29 mm wide with 0.2 mm gap on F.Cu over an In1.Cu ground plane. Check this against your fab's 4-layer 1.0 mm stack-up for 90 ohm differential before ordering.
-- DRC reports one "missing connection" between the GND nets of the two boards. That is expected because they are separate boards in one file. Split or panelise them for ordering.
+- The polarity differs per connector so that no pair crosses. USB 3 receivers correct inversion during link training, so the host does not care.
+- The Micro-B branch runs on F.Cu only. The Type-B branch drops through one via per line and runs 5 mm (TX) / 13 mm (RX) on B.Cu to the through-hole pins.
+- The pads of the two cap positions overlap on purpose. C1-C4 use `C_0402_AltPosition`, a 0402 without courtyard or silkscreen, so DRC stays clean.
+- DRC: no errors, 8 cosmetic warnings (connector silkscreen at the board edge and near pads, one library mismatch on TP1).
 - No Micro-B 3D model is included (none available from EasyEDA).
 
 ## Libraries
 
-`USB2SFP.kicad_sym`, `USB2SFP.pretty/`, `USB2SFP.3dshapes/`: SFP module edge fingers, both USB connectors (imported with easyeda2kicad, pin-checked against the datasheets) and the board outlines.
+`USB2SFP.kicad_sym`, `USB2SFP.pretty/`, `USB2SFP.3dshapes/`: SFP module edge fingers, both USB connectors (imported with easyeda2kicad, pin-checked against the datasheets), the board outline and the alternate-position 0402.
 
 ## Shell
 
