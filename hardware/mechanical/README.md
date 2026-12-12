@@ -1,12 +1,13 @@
 # Printable SFP shell
 
-`sfp_shell.py` (CadQuery) generates a two-part shell that turns each adapter PCB into an
-SFP-shaped module. Outputs are in `out/`:
+`sfp_shell.py` (CadQuery) generates a two-part shell that fills the SFP cage around the
+adapter PCB, so the board sits at the right height and does not shake. It covers nothing
+outside the cage, so the same two parts fit both boards. Outputs are in `out/`:
 
 | File | Use |
 |---|---|
-| `sfp_shell_<variant>_top.stl`, `_bottom.stl` | Print these (already in print orientation) |
-| `sfp_shell_<variant>_top.step`, `_bottom.step` | Editable CAD |
+| `sfp_shell_top.stl`, `sfp_shell_bottom.stl` | Print these (already in print orientation) |
+| `sfp_shell_top.step`, `sfp_shell_bottom.step` | Editable CAD |
 | `sfp_shell_<variant>_assembly.step`, `.svg` | Shell + PCB outline, for checking fit |
 
 `<variant>` is `typeB` (HC-USB3.0-L1845-BF board) or `microB` (XUBF-0830-0506 board).
@@ -26,14 +27,13 @@ Per module: 2 x M2 x 6 cap-head screws, 2 x M2 hex nuts.
 
 - In-cage body: 13.4 mm wide (D), 8.5 mm high (C), PCB 2.25 mm above the bottom (N).
 - Housing rear 3.2 mm behind the PCB edge (S - U); bottom open for the last 7.2 mm of PCB (U - T), with 0.7 mm side skirts (R).
-- Positive stop 44.3 mm from the PCB edge (U + V): the wider head butts against the cage front.
+- Positive stop 44.3 mm from the PCB edge (U + V): a 1 mm lip on the top and sides of the top shell butts against the cage mouth. It is the only part outside the cage.
 - Latch boss on the bottom, shoulder 41.8 mm from the PCB edge (U), 0.45 mm high (Z).
 
 ## Things to know
 
 - Not printed or test-fitted yet. `FIT`, `NUT_AF` and `SCREW_D` at the top of the script are the knobs to tune for your printer.
 - There is no latch release. The boss is shortened to 1.3 mm and eased on both faces so the module can be pulled out by hand; set `Z_BOSS` lower if it grips too hard.
-- The head outside the cage is 20.4 mm wide, which is wider than the 16.25 mm pitch of ganged cages, so it blocks the neighbouring ports. The USB connectors also stand taller than the 8.5 mm module height.
-- Type-B: the bottom plate has a window under the through-hole pins. Trim the pins flush with the plate if they must not protrude below the module.
+- The stop lip makes the part 15.4 mm wide and 1 mm taller than the cage opening; set `LIP_H` lower if it fouls a neighbouring module in ganged or stacked cages.
 - The plastic shell gives no EMI shielding and does not ground to the cage.
 - Minimum wall is 0.7 mm (rear skirts) and the nut seats on 0.65 mm of plastic; use a 0.4 mm nozzle, 0.1-0.15 mm layers, and do not over-tighten.
