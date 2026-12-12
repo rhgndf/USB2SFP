@@ -1,0 +1,304 @@
+(footprint "CONN-SMD_XUBF-0830-0506"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "USB 3.0 Micro-B receptacle, right angle, SMD, XUBF-0830-0506 (LCSC C18202148)")
+	(tags "USB3 Micro-B C18202148")
+	(property "Reference" "REF**"
+		(at 0 -5.338 0)
+		(layer "F.SilkS")
+		(uuid "73fec73c-a9c9-4aa6-8415-64884dd6c5b8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CONN-SMD_XUBF-0830-0506"
+		(at 0 5.338 0)
+		(layer "F.Fab")
+		(uuid "29d51466-53d1-4ff2-86cc-9622a2708f6a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "17a231c6-29ce-47c2-820c-497cffc3c8db")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1e015085-0757-4d13-a28c-80b69d8233de")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C18202148"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a24992bf-52ee-408b-bfac-b07274cec614")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -6.15 -1.31)
+		(end -6.16 0.28)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6577c73b-193f-47e4-8c31-5690b996c2ed")
+	)
+	(fp_line
+		(start -6.14 2.49)
+		(end -6.14 3.8)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bc2cce07-6218-4a12-adef-3c93c115ee67")
+	)
+	(fp_line
+		(start -6.14 3.8)
+		(end 6.75 3.8)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "52d459a5-f5d1-47dc-8786-03b788458675")
+	)
+	(fp_line
+		(start -4.41 -1.31)
+		(end -6.16 -1.31)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "866a7f30-e7fa-460e-9508-74bd4a13db96")
+	)
+	(fp_line
+		(start 2.29 -1.31)
+		(end -1.05 -1.31)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "936b4bfd-d4c9-4315-93bf-eec9bf819ad6")
+	)
+	(fp_line
+		(start 6.75 -1.31)
+		(end 6.76 0.19)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a6833bce-c17e-4a67-be09-1783c26e3c65")
+	)
+	(fp_line
+		(start 6.75 3.8)
+		(end 6.74 2.54)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f27675a8-6022-4d78-8a5e-0221c593291a")
+	)
+	(fp_line
+		(start 6.79 -1.31)
+		(end 5.65 -1.31)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bc20aa35-03c4-4c53-87d6-2d2f92db52de")
+	)
+	(fp_circle
+		(center -6.72 -1.71)
+		(end -6.69 -1.71)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "2cd4179c-de5c-4b5f-b9cf-1b8b21274513")
+	)
+	(fp_line
+		(start -6.2 -1.25)
+		(end 6.7 -1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8e652bcd-c661-40cd-a5ae-99ead324b0cd")
+	)
+	(fp_line
+		(start -6.2 3.77)
+		(end -6.2 -1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "69d04e50-d161-46e0-bc49-a8c0695f653f")
+	)
+	(fp_line
+		(start 6.7 -1.25)
+		(end 6.7 3.77)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0e61c260-074a-472a-98d2-66bf5b6c9cb7")
+	)
+	(fp_line
+		(start 6.7 3.77)
+		(end -6.2 3.77)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b544e32a-946e-4d61-ad36-141e9ef3a7f0")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "88ebb03d-1ae6-4c9d-be9a-855afc75ebd4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -4.03 -1.34)
+		(size 0.3 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "416d8eba-8bc0-467d-b8a2-687a2c5838d1")
+	)
+	(pad "2" smd rect
+		(at -3.38 -1.34)
+		(size 0.3 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3bf66225-3f96-4e2f-a5c8-dcef20949aa7")
+	)
+	(pad "3" smd rect
+		(at -2.73 -1.34)
+		(size 0.3 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "14d0664f-660d-4ce6-9943-3fcde6a6d4aa")
+	)
+	(pad "4" smd rect
+		(at -2.08 -1.34)
+		(size 0.3 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f7f03452-ab65-4cc6-a015-a2b6a9176c39")
+	)
+	(pad "5" smd rect
+		(at -1.43 -1.34)
+		(size 0.3 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "74da95fd-1fec-4cf6-832a-e2be765b3a12")
+	)
+	(pad "6" smd rect
+		(at 2.67 -1.34)
+		(size 0.3 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "39d7c534-8685-4124-84f8-a6929723b899")
+	)
+	(pad "7" smd rect
+		(at 3.32 -1.34)
+		(size 0.3 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "fbc65f91-8046-41dd-a949-fc97a1b439d2")
+	)
+	(pad "8" smd rect
+		(at 3.97 -1.34)
+		(size 0.3 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e7e7aced-6104-4596-b431-2d77d72e192f")
+	)
+	(pad "9" smd rect
+		(at 4.62 -1.34)
+		(size 0.3 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5f51803e-32db-4832-a171-5bdf2f0466dd")
+	)
+	(pad "10" smd rect
+		(at 5.27 -1.34)
+		(size 0.3 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "194e2fa3-9973-4b5b-bf36-bb85da3cee7a")
+	)
+	(pad "SH" smd rect
+		(at -6.48 1.34)
+		(size 2.3 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1650aaca-07d9-46ce-b814-f3e4a547cddc")
+	)
+	(pad "SH" smd rect
+		(at 6.48 1.34)
+		(size 2.3 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0c4cb2aa-69e7-4075-a535-4bf0d6029adb")
+	)
+	(pad "SH" smd rect
+		(at -3.88 1.34)
+		(size 1.8 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "369be015-d19f-4d53-abd1-3b89bca90712")
+	)
+	(pad "SH" smd rect
+		(at -1.58 1.34)
+		(size 1.8 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1e4a3b7d-25fc-4db5-8384-7828c01f0425")
+	)
+	(pad "SH" smd rect
+		(at 1.02 1.34)
+		(size 2.3 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d27bf8ea-9e15-4a28-909c-561d52713264")
+	)
+	(pad "SH" smd rect
+		(at 3.77 1.34)
+		(size 1.8 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9254d5e4-40a9-43af-8fa7-bb4adc79c135")
+	)
+	(embedded_fonts no)
+)
