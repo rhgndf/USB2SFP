@@ -34,6 +34,25 @@ VBUS only feeds a test point and an LED. The USB shield goes to GND through 1 MO
 - DRC: no errors, 8 cosmetic warnings (connector silkscreen at the board edge and near pads, one library mismatch on TP1).
 - No Micro-B 3D model is included (none available from EasyEDA).
 
+## JLCPCB assembly
+
+Every fitted part has an `LCSC` field, read by [kicad-jlcpcb-tools](https://github.com/bouni/kicad-jlcpcb-tools) (PCB Editor: Tools > External Plugins > JLCPCB Tools > Generate).
+
+| Refs | Part | LCSC | JLCPCB type |
+|---|---|---|---|
+| C1, C2, C11, C12 | 100 nF 16 V X7R 0402, CL05B104KO5NNNC | C1525 | Basic |
+| C3, C4, C13, C14 | 330 nF 10 V X5R 0402, CC0402KRX5R6BB334 | C107013 | Extended |
+| C5 | 4.7 nF 50 V X7R 0402, 0402B472K500NT | C1538 | Basic |
+| R1 | 1 k 1 % 0402, 0402WGF1001TCE | C11702 | Basic |
+| R2 | 1 M 1 % 0402, 0402WGF1004TCE | C26083 | Basic |
+| D1 | Red LED 0603, KT-0603R | C2286 | Basic |
+| J4 | XUBF-0830-0506 | C18202148 | Extended |
+| J2 | HC-USB3.0-L1845-BF | C7501849 | Extended |
+
+The default build is the Micro-B option: J2 and C1-C4 are marked DNP, so the generated BOM and CPL contain only top-side SMT parts. For a Type-B build, clear DNP on J2 and C1-C4 and set it on J4 and C11-C14. J1, H1, H2, JP1, JP2 and TP1 have no part and are excluded from BOM and CPL.
+
+Check the J4 orientation in JLCPCB's placement preview before ordering; no rotation correction has been verified for it.
+
 ## Libraries
 
 `USB2SFP.kicad_sym`, `USB2SFP.pretty/`, `USB2SFP.3dshapes/`: SFP module edge fingers, both USB connectors (imported with easyeda2kicad, pin-checked against the datasheets), the board outline and the alternate-position 0402.

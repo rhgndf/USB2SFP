@@ -2810,7 +2810,7 @@
 		)
 		(uuid "4ab94892-b1bd-4d2e-ba67-1de1cd42c35f")
 	)
-	(text "NOTES\n\n1. Passive adapter, one PCB for both connectors. The FPGA is the\n   USB device (upstream-facing port):\n   SFP TD+/-  (FPGA GTX TX)  ->  100 nF  ->  USB SSTX\n   USB SSRX  ->  330 nF  ->  SFP RD+/-  (FPGA GTX RX)\n   The caps are the AC coupling the SFP MSA expects inside a module.\n\n2. ASSEMBLY OPTIONS - fit ONE connector and ITS four caps only:\n   Micro-B (top side, all SMT):      J4 + C11 C12 C13 C14\n   Type-B  (bottom side, by hand):   J2 + C1  C2  C3  C4\n   The caps steer the SuperSpeed pairs, so the unused branch is\n   left disconnected (no stub). Everything else is shared.\n\n3. POLARITY follows the layout so the pairs never twist:\n   Micro-B:  TX straight,  RX inverted (RD+ = SSRX-)\n   Type-B:   TX inverted (TD+ = SSTX-),  RX straight\n   USB 3 receivers must detect and correct inversion, so the host\n   does not care. For the FPGA RX: GTX RXPOLARITY = 1 with Micro-B,\n   0 with Type-B (or let the PHY detect it during polling).\n\n4. USB 2.0 D+/D- are optional. Close JP1/JP2 to bring them to\n   TX_FAULT (pin 2) / TX_DISABLE (pin 3) for a full-speed soft PHY.\n   Leave open for SuperSpeed-only use (TX_FAULT then reads high\n   through the host pull-up; ignore it in the FPGA).\n\n5. MOD_DEF0 and LOS are grounded: module present, signal OK.\n   VccT/VccR (3.3 V) are unused. VBUS only drives the LED / TP.\n\n6. Shield is tied to GND through 1M || 4.7 nF.\n\n7. PCB: 4 layers, 1.0 mm thick, ENIG (or hard gold) fingers with\n   bevel on the SFP edge. SS pairs 90 ohm differential.\n\n8. H1, H2: M2 x 6 screw + M2 nut clamp the printed SFP shell\n   (see mechanical/)."
+	(text "NOTES\n\n1. Passive adapter, one PCB for both connectors. The FPGA is the\n   USB device (upstream-facing port):\n   SFP TD+/-  (FPGA GTX TX)  ->  100 nF  ->  USB SSTX\n   USB SSRX  ->  330 nF  ->  SFP RD+/-  (FPGA GTX RX)\n   The caps are the AC coupling the SFP MSA expects inside a module.\n\n2. ASSEMBLY OPTIONS - fit ONE connector and ITS four caps only:\n   Micro-B (top side, all SMT):      J4 + C11 C12 C13 C14\n   Type-B  (bottom side, by hand):   J2 + C1  C2  C3  C4\n   The caps steer the SuperSpeed pairs, so the unused branch is\n   left disconnected (no stub). Everything else is shared.\n   Default (JLCPCB BOM/CPL): Micro-B. J2 and C1..C4 are marked DNP.\n\n3. POLARITY follows the layout so the pairs never twist:\n   Micro-B:  TX straight,  RX inverted (RD+ = SSRX-)\n   Type-B:   TX inverted (TD+ = SSTX-),  RX straight\n   USB 3 receivers must detect and correct inversion, so the host\n   does not care. For the FPGA RX: GTX RXPOLARITY = 1 with Micro-B,\n   0 with Type-B (or let the PHY detect it during polling).\n\n4. USB 2.0 D+/D- are optional. Close JP1/JP2 to bring them to\n   TX_FAULT (pin 2) / TX_DISABLE (pin 3) for a full-speed soft PHY.\n   Leave open for SuperSpeed-only use (TX_FAULT then reads high\n   through the host pull-up; ignore it in the FPGA).\n\n5. MOD_DEF0 and LOS are grounded: module present, signal OK.\n   VccT/VccR (3.3 V) are unused. VBUS only drives the LED / TP.\n\n6. Shield is tied to GND through 1M || 4.7 nF.\n\n7. PCB: 4 layers, 1.0 mm thick, ENIG (or hard gold) fingers with\n   bevel on the SFP edge. SS pairs 90 ohm differential.\n\n8. H1, H2: M2 x 6 screw + M2 nut clamp the printed SFP shell\n   (see mechanical/)."
 		(at 235 45 0)
 		(effects
 			(font
@@ -3114,7 +3114,7 @@
 		(lib_id "USB2SFP:SFP_Module_Edge")
 		(at 63.5 88.9 0)
 		(unit 1)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(uuid "dc6cd553-f787-4f1b-9441-4a06b343708a")
@@ -3194,7 +3194,7 @@
 		(unit 1)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "dd94fd12-9973-4e8b-b3f4-f0329398b6c8")
 		(property "Reference" "J2"
 			(at 215.9 55.88 0)
@@ -3272,7 +3272,7 @@
 		(unit 1)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "095e74ed-cae3-4dd0-94f7-847990235c62")
 		(property "Reference" "C1"
 			(at 121.32 59.06 90)
@@ -3352,7 +3352,7 @@
 		(unit 1)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "b6143c5a-aaaf-4502-aee2-65637a96fe1d")
 		(property "Reference" "C2"
 			(at 134.02 65.4 90)
@@ -3432,7 +3432,7 @@
 		(unit 1)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "3a1fb938-950d-42f5-93fc-cb25cecbafe7")
 		(property "Reference" "C3"
 			(at 121.32 66.68 90)
@@ -3512,7 +3512,7 @@
 		(unit 1)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "e71d729b-0a93-4415-a7cb-3f00be0ab5a0")
 		(property "Reference" "C4"
 			(at 134.02 73.02 90)
