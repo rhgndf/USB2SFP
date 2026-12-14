@@ -273,7 +273,7 @@
 		(uuid "56e00bf2-00a5-4672-a61c-bd40d67392cf")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/USB2SFP.3dshapes/USB-B-TH_9P-L18.5-W12.0.step"
+	(model "${KIPRJMOD}/../USB2SFP.3dshapes/USB-B-TH_9P-L18.5-W12.0.step"
 		(offset
 			(xyz 0 0 0)
 		)

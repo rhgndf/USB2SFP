@@ -1,7 +1,7 @@
 # USB2SFP hardware
 
 Passive adapter that plugs into an SFP cage and brings an FPGA GTX pair out as a USB 3 SuperSpeed port.
-KiCad 10 project: `sfp2usbB.kicad_pro`. Shell: [mechanical/README.md](mechanical/README.md).
+KiCad 10 projects: `sfp2usbB/` (Micro-B or Type-B, below) and `sfp2typec/` (USB-C, in progress). Both use the libraries in this folder. Shell: [mechanical/README.md](mechanical/README.md).
 
 ## Builds
 
