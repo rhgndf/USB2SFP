@@ -32,6 +32,7 @@ Per module: 2 x M2 x 6 cap-head screws, 2 x M2 hex nuts.
 
 - Not printed or test-fitted yet. `FIT`, `NUT_AF` and `SCREW_D` at the top of the script are the knobs to tune for your printer.
 - There is no latch release. The boss is shortened to 1.3 mm and eased on both faces so the module can be pulled out by hand; set `Z_BOSS` lower if it grips too hard.
-- The stop lip makes the part 15.4 mm wide and 1 mm taller than the cage opening; set `LIP_H` lower if it fouls a neighbouring module in ganged or stacked cages.
+- One adapter per row of ports: outside the cage the PCB widens to 17.2 mm, more than an SFP cage is wide (about 14 mm), so two adapters cannot sit in adjacent ports of a ganged cage, whatever `LIP_H` is. The stop lip (15.4 mm wide, 1 mm taller than the cage opening) is the smaller limit; set `LIP_H` lower if it fouls an ordinary module in the next port.
+- The Type-B connector is on the bottom of the PCB. It starts about 4 mm in front of the cage mouth and reaches well below the cage floor, so that space must be clear of the host board, and in a stacked cage it blocks the port below. Use the Micro-B build there.
 - The plastic shell gives no EMI shielding and does not ground to the cage.
 - Minimum wall is 0.7 mm (rear skirts) and the nut seats on 0.65 mm of plastic; use a 0.4 mm nozzle, 0.1-0.15 mm layers, and do not over-tighten.
