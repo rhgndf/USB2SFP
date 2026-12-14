@@ -3180,7 +3180,7 @@
 			)
 		)
 		(instances
-			(project "USB2SFP"
+			(project "sfp2usbB"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "J1")
 					(unit 1)
@@ -3258,7 +3258,7 @@
 			)
 		)
 		(instances
-			(project "USB2SFP"
+			(project "sfp2usbB"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "J2")
 					(unit 1)
@@ -3338,7 +3338,7 @@
 			)
 		)
 		(instances
-			(project "USB2SFP"
+			(project "sfp2usbB"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "C1")
 					(unit 1)
@@ -3418,7 +3418,7 @@
 			)
 		)
 		(instances
-			(project "USB2SFP"
+			(project "sfp2usbB"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "C2")
 					(unit 1)
@@ -3498,7 +3498,7 @@
 			)
 		)
 		(instances
-			(project "USB2SFP"
+			(project "sfp2usbB"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "C3")
 					(unit 1)
@@ -3578,7 +3578,7 @@
 			)
 		)
 		(instances
-			(project "USB2SFP"
+			(project "sfp2usbB"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "C4")
 					(unit 1)
@@ -3640,7 +3640,7 @@
 			)
 		)
 		(instances
-			(project "USB2SFP"
+			(project "sfp2usbB"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "JP1")
 					(unit 1)
@@ -3702,7 +3702,7 @@
 			)
 		)
 		(instances
-			(project "USB2SFP"
+			(project "sfp2usbB"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "JP2")
 					(unit 1)
@@ -3780,7 +3780,7 @@
 			)
 		)
 		(instances
-			(project "USB2SFP"
+			(project "sfp2usbB"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "J4")
 					(unit 1)
@@ -3860,7 +3860,7 @@
 			)
 		)
 		(instances
-			(project "USB2SFP"
+			(project "sfp2usbB"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "C11")
 					(unit 1)
@@ -3940,7 +3940,7 @@
 			)
 		)
 		(instances
-			(project "USB2SFP"
+			(project "sfp2usbB"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "C12")
 					(unit 1)
@@ -4020,7 +4020,7 @@
 			)
 		)
 		(instances
-			(project "USB2SFP"
+			(project "sfp2usbB"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "C13")
 					(unit 1)
@@ -4100,7 +4100,7 @@
 			)
 		)
 		(instances
-			(project "USB2SFP"
+			(project "sfp2usbB"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "C14")
 					(unit 1)
@@ -4180,7 +4180,7 @@
 			)
 		)
 		(instances
-			(project "USB2SFP"
+			(project "sfp2usbB"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "R2")
 					(unit 1)
@@ -4260,7 +4260,7 @@
 			)
 		)
 		(instances
-			(project "USB2SFP"
+			(project "sfp2usbB"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "C5")
 					(unit 1)
@@ -4322,7 +4322,7 @@
 			)
 		)
 		(instances
-			(project "USB2SFP"
+			(project "sfp2usbB"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "TP1")
 					(unit 1)
@@ -4402,7 +4402,7 @@
 			)
 		)
 		(instances
-			(project "USB2SFP"
+			(project "sfp2usbB"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "R1")
 					(unit 1)
@@ -4493,7 +4493,7 @@
 			)
 		)
 		(instances
-			(project "USB2SFP"
+			(project "sfp2usbB"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "D1")
 					(unit 1)
@@ -4554,7 +4554,7 @@
 			)
 		)
 		(instances
-			(project "USB2SFP"
+			(project "sfp2usbB"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "#PWR01")
 					(unit 1)
@@ -4615,7 +4615,7 @@
 			)
 		)
 		(instances
-			(project "USB2SFP"
+			(project "sfp2usbB"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "#PWR02")
 					(unit 1)
@@ -4676,7 +4676,7 @@
 			)
 		)
 		(instances
-			(project "USB2SFP"
+			(project "sfp2usbB"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "#PWR03")
 					(unit 1)
@@ -4737,7 +4737,7 @@
 			)
 		)
 		(instances
-			(project "USB2SFP"
+			(project "sfp2usbB"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "#PWR04")
 					(unit 1)
@@ -4798,7 +4798,7 @@
 			)
 		)
 		(instances
-			(project "USB2SFP"
+			(project "sfp2usbB"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "#PWR06")
 					(unit 1)
@@ -4859,7 +4859,7 @@
 			)
 		)
 		(instances
-			(project "USB2SFP"
+			(project "sfp2usbB"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "#FLG01")
 					(unit 1)
@@ -4919,7 +4919,7 @@
 			)
 		)
 		(instances
-			(project "USB2SFP"
+			(project "sfp2usbB"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "H1")
 					(unit 1)
@@ -4979,7 +4979,7 @@
 			)
 		)
 		(instances
-			(project "USB2SFP"
+			(project "sfp2usbB"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "H2")
 					(unit 1)

@@ -492,7 +492,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "USB2SFP.kicad_pro",
+    "filename": "sfp2usbB.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -771,8 +771,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "USB2SFP.kicad_sch",
-        "name": "USB2SFP",
+        "filename": "sfp2usbB.kicad_sch",
+        "name": "sfp2usbB",
         "uuid": "00000000-0000-0000-0000-000000000000"
       }
     ],
