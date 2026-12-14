@@ -24,6 +24,8 @@ Everything else (C5, R1, R2, D1, JP1, JP2) is on top and common to both. Each ca
 
 VBUS only feeds a test point and an LED. The USB shield goes to GND through 1 MOhm || 4.7 nF.
 
+Check the host board before closing JP1/JP2: whatever it has on TxFault and TxDisable ends up on D+ and D-. The SFP MSA requires a 4.7-10 kOhm pull-up on TxFault on the host, so with JP1 closed D+ is always pulled up. The host may then see a device attached as soon as the cable is in, and the FPGA cannot do a soft disconnect. A pull-up on TxDisable lands on D- the same way, and the two together hold the bus in SE1, so USB 2.0 will not enumerate. Series resistors or level shifters on either line are in the D+/D- path too.
+
 ## Fabrication notes
 
 - Order 1.0 mm thickness, ENIG or hard gold, with a 0.3 mm x 45 deg bevel on the SFP edge (INF-8074 Fig. 2).
