@@ -518,6 +518,9 @@
       },
       {
         "clearance": 0.15,
+        "diff_pair_gap": 0.2,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.29,
         "name": "USB3_SS",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": -1,
@@ -525,10 +528,7 @@
         "track_width": 0.29,
         "tuning_profile": "",
         "via_diameter": 0.5,
-        "via_drill": 0.25,
-        "diff_pair_width": 0.29,
-        "diff_pair_gap": 0.2,
-        "diff_pair_via_gap": 0.25
+        "via_drill": 0.25
       }
     ],
     "meta": {
@@ -600,6 +600,38 @@
       {
         "netclass": "USB3_SS",
         "pattern": "/B_SSRX_N"
+      },
+      {
+        "netclass": "USB3_SS",
+        "pattern": "/TD_P"
+      },
+      {
+        "netclass": "USB3_SS",
+        "pattern": "/TD_N"
+      },
+      {
+        "netclass": "USB3_SS",
+        "pattern": "/RD_P"
+      },
+      {
+        "netclass": "USB3_SS",
+        "pattern": "/RD_N"
+      },
+      {
+        "netclass": "USB3_SS",
+        "pattern": "/UB_SSTX_P"
+      },
+      {
+        "netclass": "USB3_SS",
+        "pattern": "/UB_SSTX_N"
+      },
+      {
+        "netclass": "USB3_SS",
+        "pattern": "/UB_SSRX_P"
+      },
+      {
+        "netclass": "USB3_SS",
+        "pattern": "/UB_SSRX_N"
       }
     ]
   },
