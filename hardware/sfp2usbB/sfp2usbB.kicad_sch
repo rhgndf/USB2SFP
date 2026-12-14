@@ -2285,6 +2285,321 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:R_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(property "Value" "R_Small"
+				(at 1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_Small_0_1"
+				(rectangle
+					(start -0.762 1.778)
+					(end 0.762 -1.778)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 0.762)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 0.762)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:D_TVS"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_TVS"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Bidirectional transient-voltage-suppression diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode TVS thyrector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_TVS_0_1"
+				(polyline
+					(pts
+						(xy -2.54 1.27)
+						(xy -2.54 -1.27)
+						(xy 2.54 1.27)
+						(xy 2.54 -1.27)
+						(xy -2.54 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 1.27)
+						(xy 0 1.27)
+						(xy 0 -1.27)
+						(xy -0.508 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0)
+						(xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_TVS_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
 		(at 92.71 91.44)
@@ -2341,20 +2656,11 @@
 		(diameter 0)
 		(uuid "9da9b34f-a10b-4033-a575-00ab50765c17")
 	)
-	
-	
-	
-	
-	
-	
-	
-	
 	(junction
 		(at 193.04 190.5)
 		(diameter 0)
 		(uuid "a917e02d-e37e-48b1-a435-bb150bf9b16d")
 	)
-	
 	(no_connect
 		(at 85.09 81.28)
 		(uuid "0a4cd4e9-fa6f-4786-a565-ce9c465b94b8")
@@ -2388,52 +2694,10 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 60.96)
-			(xy 196.85 60.96)
-		)
-		(uuid "82a27ea4-ef03-4a1b-8559-d059b28a6f70")
-	)
-	(wire
-		(pts
 			(xy 85.09 63.5)
 			(xy 132.08 63.5)
 		)
 		(uuid "c19c1894-337a-466c-a2c4-cb5f1799b226")
-	)
-	(wire
-		(pts
-			(xy 137.16 63.5)
-			(xy 196.85 63.5)
-		)
-		(uuid "0d0ab85a-a563-4bb1-aaec-0c9ae3126e4f")
-	)
-	(wire
-		(pts
-			(xy 85.09 68.58)
-			(xy 119.38 68.58)
-		)
-		(uuid "16df3d3f-305c-46ae-b0f6-bcf7d9251a3e")
-	)
-	(wire
-		(pts
-			(xy 124.46 68.58)
-			(xy 196.85 68.58)
-		)
-		(uuid "3031f56b-bcbf-41cc-ac9f-7b7628f435ac")
-	)
-	(wire
-		(pts
-			(xy 85.09 71.12)
-			(xy 132.08 71.12)
-		)
-		(uuid "8a5e03a6-4f7d-40bf-8fd1-cde9a45b1543")
-	)
-	(wire
-		(pts
-			(xy 137.16 71.12)
-			(xy 196.85 71.12)
-		)
-		(uuid "43b4633c-826e-44cf-b8ef-d9f5f324baf9")
 	)
 	(wire
 		(pts
@@ -2799,46 +3063,96 @@
 		)
 		(uuid "da5f77d9-0d0d-4c03-9e09-70d589e439ae")
 	)
-	(text "USB2SFP  -  USB 3.0 (5 Gbps) on FPGA GTX transceivers through an SFP cage"
-		(at 40 25 0)
-		(effects
-			(font
-				(size 3 3)
-				(bold yes)
-			)
-			(justify left top)
+	(wire
+		(pts
+			(xy 85.09 68.58)
+			(xy 93.98 68.58)
 		)
-		(uuid "4ab94892-b1bd-4d2e-ba67-1de1cd42c35f")
+		(uuid "c1c18232-8c43-4735-a5c7-391ded01e227")
 	)
-	(text "NOTES\n\n1. Passive adapter, one PCB for both connectors. The FPGA is the\n   USB device (upstream-facing port):\n   SFP TD+/-  (FPGA GTX TX)  ->  100 nF  ->  USB SSTX\n   USB SSRX  ->  330 nF  ->  SFP RD+/-  (FPGA GTX RX)\n   The caps are the AC coupling the SFP MSA expects inside a module.\n\n2. ASSEMBLY OPTIONS - fit ONE connector and ITS four caps only:\n   Micro-B (top side, all SMT):      J4 + C11 C12 C13 C14\n   Type-B  (bottom side, by hand):   J2 + C1  C2  C3  C4\n   The caps steer the SuperSpeed pairs, so the unused branch is\n   left disconnected (no stub). Everything else is shared.\n   Default (JLCPCB BOM/CPL): Micro-B. J2 and C1..C4 are marked DNP.\n\n3. POLARITY follows the layout so the pairs never twist:\n   Micro-B:  TX straight,  RX inverted (RD+ = SSRX-)\n   Type-B:   TX inverted (TD+ = SSTX-),  RX straight\n   USB 3 receivers must detect and correct inversion, so the host\n   does not care. For the FPGA RX: GTX RXPOLARITY = 1 with Micro-B,\n   0 with Type-B (or let the PHY detect it during polling).\n\n4. USB 2.0 D+/D- are optional. Close JP1/JP2 to bring them to\n   TX_FAULT (pin 2) / TX_DISABLE (pin 3) for a full-speed soft PHY.\n   Leave open for SuperSpeed-only use (TX_FAULT then reads high\n   through the host pull-up; ignore it in the FPGA).\n\n5. MOD_DEF0 and LOS are grounded: module present, signal OK.\n   VccT/VccR (3.3 V) are unused. VBUS only drives the LED / TP.\n\n6. Shield is tied to GND through 1M || 4.7 nF.\n\n7. PCB: 4 layers, 1.0 mm thick, ENIG (or hard gold) fingers with\n   bevel on the SFP edge. SS pairs 90 ohm differential.\n\n8. H1, H2: M2 x 6 screw + M2 nut clamp the printed SFP shell\n   (see mechanical/)."
-		(at 235 45 0)
-		(effects
-			(font
-				(size 1.8 1.8)
-			)
-			(justify left top)
+	(wire
+		(pts
+			(xy 85.09 71.12)
+			(xy 93.98 71.12)
 		)
-		(uuid "96863144-1ad7-4adb-a11c-bd8e30b97a54")
+		(uuid "11a83443-6609-481f-b638-59e31e6dd0cb")
 	)
-	(text "OPTION A  -  USB 3.0 Type-B, through-hole, BOTTOM side: fit J2 + C1..C4  (HC-USB3.0-L1845-BF, C7501849)"
-		(at 62 48 0)
-		(effects
-			(font
-				(size 1.8 1.8)
-			)
-			(justify left top)
+	(wire
+		(pts
+			(xy 167.64 60.96)
+			(xy 196.85 60.96)
 		)
-		(uuid "5d7dcad1-4b04-4d9c-b891-be1d0bdacc9b")
+		(uuid "099191b7-c600-415c-8ed2-00e186ddd908")
 	)
-	(text "OPTION B  -  USB 3.0 Micro-B, SMT, TOP side: fit J4 + C11..C14  (XUBF-0830-0506, C18202148)"
-		(at 62 145 0)
-		(effects
-			(font
-				(size 1.8 1.8)
-			)
-			(justify left top)
+	(wire
+		(pts
+			(xy 167.64 63.5)
+			(xy 196.85 63.5)
 		)
-		(uuid "9b8ccedf-8c68-48f0-8216-689029795a04")
+		(uuid "7c9270b2-c547-413a-93b9-c79c87bf754c")
+	)
+	(wire
+		(pts
+			(xy 167.64 68.58)
+			(xy 196.85 68.58)
+		)
+		(uuid "41b3dbfa-85c8-404d-9fa8-a1308e8dde26")
+	)
+	(wire
+		(pts
+			(xy 167.64 71.12)
+			(xy 196.85 71.12)
+		)
+		(uuid "0a18d9a1-4cc2-4f42-b59f-d78a705bb561")
+	)
+	(wire
+		(pts
+			(xy 116.84 128.27)
+			(xy 116.84 125.73)
+		)
+		(uuid "a98aace6-e757-4e70-bfa2-e1116d6c9ebe")
+	)
+	(wire
+		(pts
+			(xy 127 128.27)
+			(xy 127 125.73)
+		)
+		(uuid "ce8a2e2b-a320-4fac-b0bc-fa7b3b381570")
+	)
+	(wire
+		(pts
+			(xy 137.16 128.27)
+			(xy 137.16 125.73)
+		)
+		(uuid "d767f737-2cfc-4b29-8888-cbbcebf558bb")
+	)
+	(wire
+		(pts
+			(xy 147.32 128.27)
+			(xy 147.32 125.73)
+		)
+		(uuid "3e26d160-c19b-480a-8066-afb905fa3a6c")
+	)
+	(wire
+		(pts
+			(xy 157.48 128.27)
+			(xy 157.48 125.73)
+		)
+		(uuid "66492ea9-ff38-4919-b4a7-0aefd0fe95dd")
+	)
+	(wire
+		(pts
+			(xy 167.64 128.27)
+			(xy 167.64 125.73)
+		)
+		(uuid "230fdf51-208b-4cdb-893a-7428f8df64f5")
+	)
+	(wire
+		(pts
+			(xy 132.08 63.5)
+			(xy 144.78 63.5)
+		)
+		(uuid "3795b430-2f15-476b-8323-a3b084d65a5c")
 	)
 	(text "Shell screws (M2 x 6 + nut)"
 		(at 203 108.5 0)
@@ -2860,16 +3174,6 @@
 		)
 		(uuid "24bb2004-f64e-4c41-a7b6-de055fb103a9")
 	)
-	(label "B_SSTX_N"
-		(at 149.86 60.96 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f4078757-1426-4812-9ebd-9ea514934d54")
-	)
 	(label "TD_N"
 		(at 93.98 63.5 0)
 		(effects
@@ -2879,16 +3183,6 @@
 			(justify left bottom)
 		)
 		(uuid "edccbf33-e9c5-4c91-88da-a2a42eea11fd")
-	)
-	(label "B_SSTX_P"
-		(at 149.86 63.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1c327637-9d59-49fd-adff-f84fdbfedb0e")
 	)
 	(label "RD_P"
 		(at 93.98 68.58 0)
@@ -2990,26 +3284,6 @@
 		)
 		(uuid "ac3852a1-8df0-4f48-af58-4feadbda5077")
 	)
-	(label "B_SSRX_P"
-		(at 149.86 68.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0a0f2930-c8b3-496e-a939-4cc670b13712")
-	)
-	(label "B_SSRX_N"
-		(at 149.86 71.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bc942b20-924a-4184-a8fa-44827f508e40")
-	)
 	(label "UB_SSRX_N"
 		(at 149.86 165.1 0)
 		(effects
@@ -3029,26 +3303,6 @@
 			(justify left bottom)
 		)
 		(uuid "06feb2c6-6dee-4545-b673-61825adfa989")
-	)
-	(label "TD_P"
-		(at 109.22 157.48 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a5d969a0-68a9-4399-8879-8f307bd15d40")
-	)
-	(label "TD_N"
-		(at 109.22 160.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2a6d6ec3-9069-411c-a27c-ea800c1af6a3")
 	)
 	(label "RD_P"
 		(at 109.22 165.1 0)
@@ -3110,7 +3364,170 @@
 		)
 		(uuid "653a92a3-45b2-4ac9-b0af-a099a544c6e5")
 	)
-	(symbol
+	(label "B_SSTX_N"
+		(at 167.64 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8ef104e7-eade-4fa6-af3a-acac18100f00")
+	)
+	(label "B_SSTX_P"
+		(at 167.64 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "369b97d5-4a88-41d2-9b0c-436de518b0fa")
+	)
+	(label "RD_N"
+		(at 167.64 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "323cd08e-ef8a-4072-aac8-ec96c717dec0")
+	)
+	(label "RD_P"
+		(at 167.64 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3c0fe1bf-84b1-4e56-88b3-9849139dd44a")
+	)
+	(label "B_SSTX_P"
+		(at 109.22 157.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2129f6ea-63ae-4ee6-b17a-6d87d73fba91")
+	)
+	(label "B_SSTX_N"
+		(at 109.22 160.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3c4a867b-3868-4818-a4aa-22096c840ccb")
+	)
+	(label "B_SSTX_P"
+		(at 116.84 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e2a2076a-debd-4ca8-94c9-2f3ee30e0363")
+	)
+	(label "B_SSTX_N"
+		(at 127 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d08fba9e-9d39-4547-8aa8-55a886453e32")
+	)
+	(label "RD_N"
+		(at 137.16 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a730fac0-6882-45c6-aaa8-ecfd14ffd4d0")
+	)
+	(label "RD_P"
+		(at 147.32 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3987a6e5-966d-4967-a5d1-23994d084825")
+	)
+	(label "USB_D_P"
+		(at 157.48 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6e3ba41d-fff5-4ed6-ad57-64d958ef1fa0")
+	)
+	(label "USB_D_N"
+		(at 167.64 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9a181a42-51b7-4dcf-9641-b6da1c92a5ce")
+	)
+	(label "B_SSTX_P"
+		(at 124.46 60.96 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a2a77781-341e-4f91-9ee7-de01535708ad")
+	)
+	
+  (label "B_SSTX_N"
+    (at 149.86 63.5 0)
+    (fields_autoplaced yes)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid "ac067adc-7cd8-4ab8-b893-aa63b97b2788")
+  )
+  (text "sfp2usbB  -  USB 3.0 (5 Gbps) on FPGA GTX transceivers through an SFP cage"
+    (at 40 25 0)
+    (effects (font (size 3 3) (bold yes)) (justify left top))
+    (uuid "69344089-71ea-4ed1-8e68-8e456fa6db21")
+  )
+  (text "OPTION A  -  USB 3.0 Type-B, through-hole, TOP side: fit J2, leave R3..R6 off  (HC-USB3.0-L1845-BF, C7501849)"
+    (at 62 48 0)
+    (effects (font (size 1.8 1.8)) (justify left top))
+    (uuid "f4efebf0-5c67-4adf-879f-256f386d7bdb")
+  )
+  (text "OPTION B  -  USB 3.0 Micro-B, SMT, TOP side: fit J4 + R3..R6 (0 ohm)  (XUBF-0830-0506, C18202148)"
+    (at 62 145 0)
+    (effects (font (size 1.8 1.8)) (justify left top))
+    (uuid "13f549b4-17f6-4588-a833-e1c9d9190e0b")
+  )
+  (text "ESD (both options): D2..D7 = PESD0402-05-GK (C53283250, 0.05 pF), at the J2 pads"
+    (at 110 118 0)
+    (effects (font (size 1.27 1.27)) (justify left top))
+    (uuid "be90bde0-8dd7-4e52-8338-6a9325033a62")
+  )
+  
+  (text "NOTES\n\n1. Passive adapter, one PCB for both connectors. The FPGA is the\n   USB device (upstream-facing port):\n   SFP TD+/-  (FPGA GTX TX)  ->  100 nF (C1, C2)  ->  USB SSTX\n   USB SSRX  ->  SFP RD+/-  (FPGA GTX RX), no caps: the host has\n   its own AC coupling caps at its transmitter.\n\n2. ASSEMBLY OPTIONS - both connectors on the TOP side, one chain:\n   SFP -> C1/C2 -> J2 pads -> R3..R6 (0 ohm) -> J4 pads\n   Micro-B (all SMT, default):  J4 + R3..R6 fitted, J2 DNP\n   Type-B  (J2 by hand):        J2 fitted, J4 + R3..R6 DNP\n   With R3..R6 off, the Type-B pads have no stub to J4.\n\n3. POLARITY is the same for both options and the pairs never twist:\n   TX straight, RX inverted (RD+ = SSRX-).\n   USB 3 receivers must detect and correct inversion, so the host\n   does not care. For the FPGA RX: GTX RXPOLARITY = 1\n   (or let the PHY detect it during polling).\n\n4. ESD: D2..D7 on the four SS lines (next to the J2 pads) and on\n   D+/D-. None on VBUS: it may reach 5.25 V, above the 5 V rating.\n\n5. USB 2.0 D+/D- are optional. Close JP1/JP2 to bring them to\n   TX_FAULT (pin 2) / TX_DISABLE (pin 3) for a full-speed soft PHY.\n   Leave open for SuperSpeed-only use (TX_FAULT then reads high\n   through the host pull-up; ignore it in the FPGA).\n\n6. MOD_DEF0 and LOS are grounded: module present, signal OK.\n   VccT/VccR (3.3 V) are unused. VBUS only drives the LED / TP.\n\n7. Shield is tied to GND through 1M || 4.7 nF.\n\n8. PCB: 4 layers, 1.0 mm thick, ENIG (or hard gold) fingers with\n   bevel on the SFP edge. SS pairs 90 ohm differential.\n\n9. H1, H2: M2 x 6 screw + M2 nut clamp the printed SFP shell\n   (see mechanical/)."
+    (at 235 45 0)
+    (effects (font (size 1.8 1.8)) (justify left top))
+    (uuid "e918d345-3f35-4899-9df4-000a891c4daa")
+  )(symbol
 		(lib_id "USB2SFP:SFP_Module_Edge")
 		(at 63.5 88.9 0)
 		(unit 1)
@@ -3261,326 +3678,6 @@
 			(project "sfp2usbB"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "J2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 121.92 60.96 90)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp yes)
-		(uuid "095e74ed-cae3-4dd0-94f7-847990235c62")
-		(property "Reference" "C1"
-			(at 121.32 59.06 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 122.52 59.06 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "USB2SFP:C_0402_AltPosition"
-			(at 121.92 60.96 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 121.92 60.96 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 121.92 60.96 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C1525"
-			(at 121.92 60.96 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05B104KO5NNNC"
-			(at 121.92 60.96 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "sfp2usbB"
-				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
-					(reference "C1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 134.62 63.5 90)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp yes)
-		(uuid "b6143c5a-aaaf-4502-aee2-65637a96fe1d")
-		(property "Reference" "C2"
-			(at 134.02 65.4 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 135.22 65.4 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "USB2SFP:C_0402_AltPosition"
-			(at 134.62 63.5 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 134.62 63.5 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 134.62 63.5 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C1525"
-			(at 134.62 63.5 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05B104KO5NNNC"
-			(at 134.62 63.5 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "sfp2usbB"
-				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
-					(reference "C2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 121.92 68.58 90)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp yes)
-		(uuid "3a1fb938-950d-42f5-93fc-cb25cecbafe7")
-		(property "Reference" "C3"
-			(at 121.32 66.68 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "330nF"
-			(at 122.52 66.68 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "USB2SFP:C_0402_AltPosition"
-			(at 121.92 68.58 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 121.92 68.58 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 121.92 68.58 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C107013"
-			(at 121.92 68.58 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CC0402KRX5R6BB334"
-			(at 121.92 68.58 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "sfp2usbB"
-				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
-					(reference "C3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 134.62 71.12 90)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp yes)
-		(uuid "e71d729b-0a93-4415-a7cb-3f00be0ab5a0")
-		(property "Reference" "C4"
-			(at 134.02 73.02 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "330nF"
-			(at 135.22 73.02 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "USB2SFP:C_0402_AltPosition"
-			(at 134.62 71.12 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 134.62 71.12 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 134.62 71.12 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C107013"
-			(at 134.62 71.12 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CC0402KRX5R6BB334"
-			(at 134.62 71.12 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "sfp2usbB"
-				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
-					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -3783,326 +3880,6 @@
 			(project "sfp2usbB"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "J4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 121.92 157.48 90)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "5d0b5c0f-a700-4aca-a1c1-2b6b05cffb1b")
-		(property "Reference" "C11"
-			(at 121.32 155.58 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 122.52 155.58 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 121.92 157.48 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 121.92 157.48 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 121.92 157.48 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C1525"
-			(at 121.92 157.48 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05B104KO5NNNC"
-			(at 121.92 157.48 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "sfp2usbB"
-				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
-					(reference "C11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 134.62 160.02 90)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "f435f3ef-61ca-475c-901e-ee88fa8b8903")
-		(property "Reference" "C12"
-			(at 134.02 161.92 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 135.22 161.92 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 134.62 160.02 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 134.62 160.02 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 134.62 160.02 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C1525"
-			(at 134.62 160.02 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05B104KO5NNNC"
-			(at 134.62 160.02 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "sfp2usbB"
-				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
-					(reference "C12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 121.92 165.1 90)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "023ce78f-6245-4731-8320-2ee7f831e203")
-		(property "Reference" "C13"
-			(at 121.32 163.2 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "330nF"
-			(at 122.52 163.2 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 121.92 165.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 121.92 165.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 121.92 165.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C107013"
-			(at 121.92 165.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CC0402KRX5R6BB334"
-			(at 121.92 165.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "sfp2usbB"
-				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
-					(reference "C13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 134.62 167.64 90)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "14a11cb1-2978-422d-ba04-1b29fd2c12c2")
-		(property "Reference" "C14"
-			(at 134.02 169.54 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "330nF"
-			(at 135.22 169.54 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 134.62 167.64 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 134.62 167.64 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 134.62 167.64 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C107013"
-			(at 134.62 167.64 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CC0402KRX5R6BB334"
-			(at 134.62 167.64 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "sfp2usbB"
-				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
-					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -4982,6 +4759,1318 @@
 			(project "sfp2usbB"
 				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
 					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 121.92 60.96 90)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "70e6f1ed-5297-4029-a028-1aafdee1eac7")
+		(property "Reference" "C1"
+			(at 120.142 60.706 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 123.952 60.706 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 121.92 60.96 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 60.96 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 121.92 60.96 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 121.92 60.96 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 121.92 60.96 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "sfp2usbB"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 147.32 63.5 90)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "21669c07-6166-4b1b-bf70-11bf121a87df")
+		(property "Reference" "C2"
+			(at 145.542 63.246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 149.352 63.246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 147.32 63.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 63.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 147.32 63.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 147.32 63.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 147.32 63.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "sfp2usbB"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 121.92 157.48 90)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e62004ef-8ff8-4309-9927-8290f87b59ca")
+		(property "Reference" "R3"
+			(at 121.92 157.48 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 121.92 155.702 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 121.92 157.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 157.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 121.92 157.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17168"
+			(at 121.92 157.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF0000TCE"
+			(at 121.92 157.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "sfp2usbB"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 134.62 160.02 90)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "115f0458-2cdd-403c-b4a5-fb77a96d3297")
+		(property "Reference" "R4"
+			(at 134.62 160.02 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 134.62 158.242 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 134.62 160.02 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 134.62 160.02 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 134.62 160.02 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17168"
+			(at 134.62 160.02 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF0000TCE"
+			(at 134.62 160.02 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "sfp2usbB"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 121.92 165.1 90)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "dcfd76b3-82e8-4503-ac06-d879a97c1510")
+		(property "Reference" "R5"
+			(at 121.92 165.1 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 121.92 163.322 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 121.92 165.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 165.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 121.92 165.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17168"
+			(at 121.92 165.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF0000TCE"
+			(at 121.92 165.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "sfp2usbB"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 134.62 167.64 90)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "247b13bb-1126-48ea-9fa3-cf456fe0bb74")
+		(property "Reference" "R6"
+			(at 134.62 167.64 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 134.62 165.862 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 134.62 167.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 134.62 167.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 134.62 167.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17168"
+			(at 134.62 167.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF0000TCE"
+			(at 134.62 167.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "sfp2usbB"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 116.84 132.08 90)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "515fae39-d415-4714-bd0e-0889fd7fcf55")
+		(property "Reference" "D2"
+			(at 114.3 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD0402-05-GK"
+			(at 119.38 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
+			(at 116.84 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(at 116.84 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C53283250"
+			(at 116.84 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PESD0402-05-GK"
+			(at 116.84 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "sfp2usbB"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 127 132.08 90)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a910a55c-259a-4f2e-826b-eefee73eeaee")
+		(property "Reference" "D3"
+			(at 124.46 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD0402-05-GK"
+			(at 129.54 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
+			(at 127 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(at 127 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C53283250"
+			(at 127 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PESD0402-05-GK"
+			(at 127 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "sfp2usbB"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 137.16 132.08 90)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9b4a632d-297f-49c2-99a6-c1dae55afa11")
+		(property "Reference" "D4"
+			(at 134.62 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD0402-05-GK"
+			(at 139.7 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
+			(at 137.16 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(at 137.16 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C53283250"
+			(at 137.16 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PESD0402-05-GK"
+			(at 137.16 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "sfp2usbB"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 147.32 132.08 90)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bd274c2c-d458-4da5-9512-e570c7dd56c9")
+		(property "Reference" "D5"
+			(at 144.78 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD0402-05-GK"
+			(at 149.86 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
+			(at 147.32 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(at 147.32 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C53283250"
+			(at 147.32 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PESD0402-05-GK"
+			(at 147.32 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "sfp2usbB"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 157.48 132.08 90)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7097b63f-a049-42a9-b976-7888a438a577")
+		(property "Reference" "D6"
+			(at 154.94 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD0402-05-GK"
+			(at 160.02 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
+			(at 157.48 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 157.48 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(at 157.48 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C53283250"
+			(at 157.48 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PESD0402-05-GK"
+			(at 157.48 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "sfp2usbB"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 167.64 132.08 90)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cd3ef0ac-f279-4e9d-af91-10c4d657cdbb")
+		(property "Reference" "D7"
+			(at 165.1 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD0402-05-GK"
+			(at 170.18 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
+			(at 167.64 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(at 167.64 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C53283250"
+			(at 167.64 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PESD0402-05-GK"
+			(at 167.64 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "sfp2usbB"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 116.84 135.89 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1f455654-6d4e-4895-9a0e-33f0fc4ef005")
+		(property "Reference" "#PWR05"
+			(at 116.84 142.24 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 116.84 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 116.84 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 116.84 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "sfp2usbB"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 127 135.89 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "be0aa509-937e-4e73-93c7-7e48e460642f")
+		(property "Reference" "#PWR07"
+			(at 127 142.24 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 127 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 127 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 127 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "sfp2usbB"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 137.16 135.89 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b75d4e96-e882-44e9-8517-4cc1002f6224")
+		(property "Reference" "#PWR08"
+			(at 137.16 142.24 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 137.16 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 137.16 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 137.16 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "sfp2usbB"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 147.32 135.89 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "52f1dd9d-fb2f-4c0b-8032-b4b45602946e")
+		(property "Reference" "#PWR09"
+			(at 147.32 142.24 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 147.32 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 147.32 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "sfp2usbB"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 157.48 135.89 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ffa7324b-c6f0-4b3d-b336-23484f4cafa1")
+		(property "Reference" "#PWR010"
+			(at 157.48 142.24 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 157.48 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 157.48 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 157.48 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 157.48 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "sfp2usbB"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 167.64 135.89 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "18ce0ee9-0e03-4aa1-a67a-b2376a2cece9")
+		(property "Reference" "#PWR011"
+			(at 167.64 142.24 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 167.64 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 167.64 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 167.64 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "sfp2usbB"
+				(path "/a277bdab-247c-4a12-9add-7e16808ca7ce"
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
