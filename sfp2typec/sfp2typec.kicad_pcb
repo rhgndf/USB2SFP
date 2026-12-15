@@ -90,14 +90,15 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C6"
-			(at 0 -1.16 0)
+			(at -0.75 -0.75 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "5d0a9546-6bf1-4f85-a0d4-cc9d077080e1")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.6 0.6)
 					(line_spacing 0)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -229,14 +230,15 @@
 		(descr "WCH  QFN, 16 Pin (https://www.wch.cn/downloads/PACKAGE_PDF.html)")
 		(tags "WCH QFN NoLead")
 		(property "Reference" "U1"
-			(at 0 -2.83 180)
+			(at 0 2.3 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "b41d0e3f-3e27-4b5f-aadb-f484c25458bb")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.6 0.6)
 					(line_spacing 0)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -777,14 +779,15 @@
 		(descr "Diode SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode")
 		(property "Reference" "D7"
-			(at 0 -1.17 90)
+			(at -1.2 0.699999 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "07cc0cd4-6ad8-453f-bfe7-fb7bca0fc8ee")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.6 0.6)
 					(line_spacing 0)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -927,14 +930,15 @@
 		(descr "Diode SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode")
 		(property "Reference" "D9"
-			(at 0 -1.17 90)
+			(at 0.45 -0.750001 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "c47fd08c-e3d1-4fb2-be38-d5d5308f5ac7")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.6 0.6)
 					(line_spacing 0)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -1077,14 +1081,15 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R4"
-			(at 0 -1.17 180)
+			(at -1.35 0.000001 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "0cdc7609-3219-4571-8591-7cbdd996928e")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.6 0.6)
 					(line_spacing 0)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -1216,14 +1221,15 @@
 		(descr "Diode SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode")
 		(property "Reference" "D3"
-			(at 0 -1.17 -90)
+			(at 0.4 0.9 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "21634246-f8a9-41a5-9e81-11880983c2a3")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.6 0.6)
 					(line_spacing 0)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -1366,14 +1372,15 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R3"
-			(at 0 -1.17 180)
+			(at 0.800001 0.75 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "79e5aeea-4432-4355-b35b-83df58beb114")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.6 0.6)
 					(line_spacing 0)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -1507,6 +1514,7 @@
 			(at 20 -1 0)
 			(unlocked yes)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "ea8ca787-fa28-4921-921e-a1bd472a19fd")
 			(effects
 				(font
@@ -1661,14 +1669,15 @@
 		(descr "Diode SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode")
 		(property "Reference" "D11"
-			(at 0 -1.17 0)
+			(at -1.65 0 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "51cf5710-fe44-47c6-97bc-7d43afee877b")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.6 0.6)
 					(line_spacing 0)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -1811,14 +1820,15 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C3"
-			(at 0 -1.16 0)
+			(at -0.75 0.75 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "407f0c4c-297e-40f1-9bda-8a4081731382")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.6 0.6)
 					(line_spacing 0)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -2236,14 +2246,15 @@
 		(descr "Diode SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode")
 		(property "Reference" "D5"
-			(at 0 -1.17 -90)
+			(at 0.2 0.900001 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "df2a4e99-46fd-4bb8-bf1e-34180feb25c7")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.6 0.6)
 					(line_spacing 0)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -2718,14 +2729,15 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R5"
-			(at 0 -1.17 0)
+			(at -1.350001 0.35 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "3d9a1764-a574-4113-806a-4996b60c775c")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.6 0.6)
 					(line_spacing 0)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -3145,14 +3157,15 @@
 		(descr "Diode SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode")
 		(property "Reference" "D6"
-			(at 0 -1.17 -90)
+			(at 0.099999 0.900001 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "d557c36b-686b-454b-9943-ebd68401daf5")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.6 0.6)
 					(line_spacing 0)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -3472,14 +3485,15 @@
 		(descr "Diode SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode")
 		(property "Reference" "D2"
-			(at 0 -1.17 90)
+			(at 0.5 0.9 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "af50434a-3358-436e-a583-8b7088217617")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.6 0.6)
 					(line_spacing 0)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -3622,14 +3636,15 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C7"
-			(at 0 -1.16 180)
+			(at 1.3 -0.7 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "06a9f588-f988-4caf-8943-045d16e56441")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.6 0.6)
 					(line_spacing 0)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -4179,14 +4194,15 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R6"
-			(at 0 -1.17 0)
+			(at 0 0.9 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "b700d6b0-3bb0-47d9-b066-827cee32edcd")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.6 0.6)
 					(line_spacing 0)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -4427,14 +4443,15 @@
 		(descr "Diode SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode")
 		(property "Reference" "D10"
-			(at 0 -1.17 0)
+			(at -0.000001 -0.750001 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "7d01edfd-baa8-42af-a1d9-829d1416a791")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.6 0.6)
 					(line_spacing 0)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -4577,14 +4594,15 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C2"
-			(at 0 -1.16 0)
+			(at -0.75 -0.75 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "39c1c56f-208e-4b36-ac4e-91a49da476cd")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.6 0.6)
 					(line_spacing 0)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -4716,14 +4734,15 @@
 		(descr "Diode SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode")
 		(property "Reference" "D8"
-			(at 0 -1.17 -90)
+			(at 0.049999 0.900001 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "0b57c423-120b-49e6-99c8-0ccd4ba2d75e")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.6 0.6)
 					(line_spacing 0)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -4866,14 +4885,15 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C1"
-			(at 0 -1.16 0)
+			(at -0.75 0.75 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "61e97292-5e18-41ad-a59c-0c41f18e637c")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.6 0.6)
 					(line_spacing 0)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -5004,14 +5024,15 @@
 		(at 144.7 80 90)
 		(descr "HOAUC HYCW351-USBC24-115B (LCSC C42400263), USB Type-C 24P receptacle, top mount, right angle, A row SMD, B row through-hole, two 0.55 mm locating pegs")
 		(property "Reference" "J2"
-			(at 0 -1 90)
+			(at 2.7 -5 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "855829f7-f09f-480d-b1cc-65d1890bbb32")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.6 0.6)
 					(line_spacing 0)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -5119,7 +5140,7 @@
 		(fp_text user "REF**"
 			(at 0 -4.8 90)
 			(unlocked yes)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "92d13a4e-376c-4a7a-a000-b40b8616d71f")
 			(effects
 				(font
@@ -5402,14 +5423,15 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C4"
-			(at 0 -1.16 0)
+			(at -0.75 -0.75 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "3a5a5135-402b-4a64-b539-4075b78cd0dd")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.6 0.6)
 					(line_spacing 0)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -5541,14 +5563,15 @@
 		(descr "Diode SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode")
 		(property "Reference" "D12"
-			(at 0 -1.17 0)
+			(at -0.000001 0.75 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "e2094ef2-f772-4549-94e6-da7c3d53f13b")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.6 0.6)
 					(line_spacing 0)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -5691,14 +5714,15 @@
 		(descr "Diode SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode")
 		(property "Reference" "D13"
-			(at 0 -1.17 0)
+			(at 0 -0.75 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "215702df-1bb4-4c03-a4ae-748168a84176")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.6 0.6)
 					(line_spacing 0)
+					(thickness 0.1)
 				)
 			)
 		)
@@ -6018,14 +6042,15 @@
 		(descr "Diode SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "diode")
 		(property "Reference" "D4"
-			(at 0 -1.17 90)
+			(at 0.05 -0.900001 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "22c4a52d-78a9-4801-bcb8-cdd205444807")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.6 0.6)
 					(line_spacing 0)
+					(thickness 0.1)
 				)
 			)
 		)
