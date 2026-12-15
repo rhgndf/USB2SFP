@@ -632,6 +632,54 @@
       {
         "netclass": "USB3_SS",
         "pattern": "/UB_SSRX_N"
+      },
+      {
+        "netclass": "USB3_SS",
+        "pattern": "/MUX_TX1_P"
+      },
+      {
+        "netclass": "USB3_SS",
+        "pattern": "/MUX_TX1_N"
+      },
+      {
+        "netclass": "USB3_SS",
+        "pattern": "/MUX_TX2_P"
+      },
+      {
+        "netclass": "USB3_SS",
+        "pattern": "/MUX_TX2_N"
+      },
+      {
+        "netclass": "USB3_SS",
+        "pattern": "/SSTX1_P"
+      },
+      {
+        "netclass": "USB3_SS",
+        "pattern": "/SSTX1_N"
+      },
+      {
+        "netclass": "USB3_SS",
+        "pattern": "/SSTX2_P"
+      },
+      {
+        "netclass": "USB3_SS",
+        "pattern": "/SSTX2_N"
+      },
+      {
+        "netclass": "USB3_SS",
+        "pattern": "/SSRX1_P"
+      },
+      {
+        "netclass": "USB3_SS",
+        "pattern": "/SSRX1_N"
+      },
+      {
+        "netclass": "USB3_SS",
+        "pattern": "/SSRX2_P"
+      },
+      {
+        "netclass": "USB3_SS",
+        "pattern": "/SSRX2_N"
       }
     ]
   },
