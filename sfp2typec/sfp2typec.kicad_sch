@@ -4399,6 +4399,38 @@
 		)
 		(uuid "0aa6d4e9-3ccc-4ce9-a60b-cb504e8574a6")
 	)
+	(text "SFP to USB-C  -  USB 3.0 (5 Gbps) passive adapter"
+		(at 40 25 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "b2e7986e-2350-44a9-b0cd-156187c16e57")
+	)
+	(text "USB-C  -  CH9441P picks the SuperSpeed lanes from CC1 / CC2"
+		(at 91 142 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "6f8b9ab5-a9a8-4448-9a9d-b54b23b7bbb8")
+	)
+	(text "ESD: PESD0402-05-GK, one per line, placed at the J2 pads"
+		(at 94 246 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "93672dba-46d3-4fee-8654-f4ae0ac58fe1")
+	)
 	(label "TD_P"
 		(at 93.98 60.96 0)
 		(effects
@@ -4697,39 +4729,6 @@
 		)
 		(uuid "9f2c1461-ae80-4e1c-964a-38b38aebdf5b")
 	)
-	(label "MUX_TX2_P"
-		(at 144.78 177.8 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d572b29e-65a4-4957-a5b1-e0b124141a59")
-	)
-	(label "MUX_TX2_N"
-		(at 144.78 180.34 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a076aba6-2f7e-487d-934e-f0178123b273")
-	)
-	(label "SSRX1_N"
-		(at 144.78 170.18 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "20c08404-b2ae-40c0-8a36-519f3d87c370")
-	)
 	(label "SSRX1_N"
 		(at 205.74 175.26 180)
 		(fields_autoplaced yes)
@@ -4740,17 +4739,6 @@
 			(justify right bottom)
 		)
 		(uuid "016b859e-2716-4f28-8c3f-389bd86cfae9")
-	)
-	(label "SSRX1_P"
-		(at 144.78 172.72 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "249c30a7-0f36-4a8a-a2fe-534c112b2001")
 	)
 	(label "SSRX1_P"
 		(at 205.74 177.8 180)
@@ -4852,17 +4840,6 @@
 		(uuid "98a07245-a82f-48f8-983f-99f26831bc15")
 	)
 	(label "SSTX2_P"
-		(at 162.56 177.8 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3715e29b-e827-41dc-8588-daa91b14eb9f")
-	)
-	(label "SSTX2_P"
 		(at 205.74 200.66 180)
 		(fields_autoplaced yes)
 		(effects
@@ -4872,17 +4849,6 @@
 			(justify right bottom)
 		)
 		(uuid "7dce1569-384e-407a-8737-9964eb2ef299")
-	)
-	(label "SSTX2_N"
-		(at 177.8 180.34 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "59e4b21a-79ee-4da3-bb97-5eb91241dcf8")
 	)
 	(label "SSTX2_N"
 		(at 205.74 198.12 180)
@@ -5045,26 +5011,71 @@
 		)
 		(uuid "929c5906-a783-4022-9662-434be4d4f9d5")
 	)
+	(label "MUX_TX2_N"
+		(at 144.78 177.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "96d273f5-caae-45a6-81a8-f3399449b146")
+	)
+	(label "MUX_TX2_P"
+		(at 144.78 180.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "78f6ce43-4796-4b80-b112-ac192b1e2340")
+	)
+	(label "SSTX2_N"
+		(at 162.56 177.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "22267206-1263-4329-9221-8ab19a970c01")
+	)
+	(label "SSTX2_P"
+		(at 177.8 180.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9b879e6a-622b-4dd2-8b45-ae342f6e18e8")
+	)
+	(label "SSRX1_P"
+		(at 144.78 170.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "374322c3-fd23-4933-9bd3-d2c1ff2aaac7")
+	)
+	(label "SSRX1_N"
+		(at 144.78 172.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1283326e-35c1-47f6-9a80-aaada3378f46")
+	)
 	
-  (text "SFP to USB-C  -  USB 3.0 (5 Gbps) passive adapter"
-    (at 40 25 0)
-    (effects (font (size 3 3) (bold yes)) (justify left bottom))
-    (uuid "b2e7986e-2350-44a9-b0cd-156187c16e57")
-  )
-  (text "USB-C  -  CH9441P picks the SuperSpeed lanes from CC1 / CC2"
-    (at 91 142 0)
-    (effects (font (size 2 2) (bold yes)) (justify left bottom))
-    (uuid "6f8b9ab5-a9a8-4448-9a9d-b54b23b7bbb8")
-  )
-  (text "ESD: PESD0402-05-GK, one per line, placed at the J2 pads"
-    (at 94 246 0)
-    (effects (font (size 1.5 1.5)) (justify left bottom))
-    (uuid "93672dba-46d3-4fee-8654-f4ae0ac58fe1")
-  )
-  (text "NOTES\n\n1. CC1 active selects TX1/RX1, CC2 active selects TX2/RX2.\n2. TX and RX are both inverted, the same in both plug orientations.\n    Set RXPOLARITY = 1. TX needs no change: the far end corrects it.\n3. TX AC caps C1-C4 sit between the mux and J2. RX has none.\n4. Device (default): fit R3, R4 (5.1k). Leave R5, R6 off.\n5. Host: fit R5, R6 (36k, LCSC C43676), leave R3, R4 off,\n    and feed 5 V into VBUS at TP1. The SFP cage has no 5 V.\n6. Close JP1, JP2 only if the FPGA side drives USB 2.0 D+/D-."
+  (text "NOTES\n\n1. CC1 active selects TX1/RX1, CC2 active selects TX2/RX2.\n2. P/N is assigned so no pair crosses on the PCB. Side 1 RX is straight\n    and side 2 RX is inverted: the FPGA must detect RX polarity in link\n    training, as USB 3 requires, or set RXPOLARITY = 0 (CC1) / 1 (CC2).\n    TX needs no change: the far end corrects it.\n3. TX AC caps C1-C4 sit between the mux and J2. RX has none.\n4. Device (default): fit R3, R4 (5.1k). Leave R5, R6 off.\n5. Host: fit R5, R6 (36k, LCSC C43676), leave R3, R4 off,\n    and feed 5 V into VBUS at TP1. The SFP cage has no 5 V.\n6. Close JP1, JP2 only if the FPGA side drives USB 2.0 D+/D-."
     (at 250 50 0)
     (effects (font (size 1.8 1.8)) (justify left top))
-    (uuid "ff3e26e7-f8ff-4e65-a848-08f5fd00eb70")
+    (uuid "f83f5283-4e14-4778-9327-f257a0f02d24")
   )(symbol
 		(lib_id "USB2SFP:SFP_Module_Edge")
 		(at 63.5 88.9 0)

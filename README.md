@@ -28,7 +28,7 @@ One board takes either connector. Fit one connector and its four coupling caps, 
 ## USB-C board (`sfp2typec`)
 
 - U1 (CH9441P, C54300797) reads CC1/CC2 and switches the SuperSpeed pairs, so the plug works either way up. J2 is HYCW351-USBC24-115B (C42400263).
-- GTX `RXPOLARITY` = 1 in both plug orientations. TX is inverted too; the far end corrects it.
+- P/N is assigned so no pair crosses, which makes the RX polarity depend on the plug orientation. The FPGA must detect it in link training, as USB 3 requires, or set `RXPOLARITY` to 0 when CC1 is active and 1 when CC2 is. The far end corrects TX.
 - Device by default: R3/R4 (5.1k) pull CC1/CC2 down. For a host, leave R3/R4 off, fit R5/R6 with 36k (C43676) and supply 5 V on VBUS yourself; the board has no 5 V source.
 - 49.3 x 11.4 mm. Everything but the last 6 mm is inside the cage; that part of the connector is what you pull on.
 - D1 (VBUS LED), TP1, JP1 and JP2 end up inside the shell, so use them before closing it.
