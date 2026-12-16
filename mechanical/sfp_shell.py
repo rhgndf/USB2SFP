@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Printable SFP module shells for the USB2SFP adapter boards.
+"""Printable SFP module shell for the USB2SFP adapter boards. One shell fits every board.
 
 Only fills the SFP cage so the PCB sits at the right height and does not move; nothing
 outside the cage is covered, so the USB connector stays clear.
@@ -44,20 +44,22 @@ BOSS_D = 4.4
 LIP_T, LIP_H = 1.0, 1.0   # stop lip at the cage mouth: thickness in X, overhang above the cage
 Z_PCB_TOP = N_PCB_Z + P_PCB_T
 
+# ---- shell, shared by every board -----------------------------------------------
+WALL = 0.8            # in-cage side wall
+SCREW_X = (12.0, 24.15)     # H1, H2
+LIP_SIDE = 0.3        # stop lip overhang at the sides
+CONN = (40.48, 4.82, 3.22)  # room for a connector that starts inside the cage: x0, half width, height
+PINS = (41.4, 5.0, 0.8)     # relief for its solder side: x0, half width, depth
+RIB_X, RIB_Y, RIB_GAP = 41.0, 5.2, 0.05   # ribs that hold the PCB edges down at the cage mouth
+
 # ---- boards --------------------------------------------------------------------
-# wall: in-cage side wall; screw_x: H1/H2; lip_side: stop lip overhang at the sides
-# conn: connector body (x0, x1, half width, height above PCB) when part of it is in the cage
-# pins: area of through-hole pins under the PCB (x0, half width, depth of the relief)
+# conn: connector body (x0, x1, half width, height above PCB), pins: its solder side (x0, half width, depth)
+SFP_END = [(8.4, 5.7), (7.3, 4.6), (0, 4.6), (0, -4.6), (7.3, -4.6), (8.4, -5.7)]
 BOARDS = {
-    "sfp2usbB": dict(
-        wall=1.2, screw_x=(12.0, 38.0), lip_side=1.0, conn=None, pins=None,
-        outline=[(0, -4.6), (7.3, -4.6), (8, -5.3), (45.3, -5.3), (48, -8.6), (66.7, -8.6),
-                 (66.7, 8.6), (48, 8.6), (45.3, 5.3), (8, 5.3), (7.3, 4.6), (0, 4.6)]),
-    "sfp2typec": dict(
-        wall=0.8, screw_x=(12.0, 24.15), lip_side=0.3,
-        conn=(40.48, 50.34, 4.82, 3.22), pins=(41.4, 5.0, 0.8),
-        outline=[(0, -4.6), (7.3, -4.6), (8.4, -5.7), (48.8, -5.7), (49.3, -5.2), (49.3, 5.2),
-                 (48.8, 5.7), (8.4, 5.7), (7.3, 4.6), (0, 4.6)]),
+    "sfp2usbB": dict(conn=(48.21, 66.65, 6.0, 11.0), pins=None,
+                     outline=SFP_END + [(45.5, -5.7), (48, -8.6), (66.7, -8.6), (66.7, 8.6), (48, 8.6), (45.5, 5.7)]),
+    "sfp2typec": dict(conn=(40.48, 50.34, 4.82, 3.22), pins=(41.4, 5.0, 0.8),
+                      outline=SFP_END + [(48.8, -5.7), (49.3, -5.2), (49.3, 5.2), (48.8, 5.7)]),
 }
 
 
@@ -67,7 +69,7 @@ def box(x0, x1, y0, y1, z0, z1):
 
 def pcb(cfg):
     b = cq.Workplane("XY").polyline(cfg["outline"]).close().extrude(P_PCB_T).translate((0, 0, N_PCB_Z))
-    for x in cfg["screw_x"]:
+    for x in SCREW_X:
         b = b.cut(cq.Workplane("XY").circle(1.1).extrude(P_PCB_T).translate((x, 0, N_PCB_Z)))
     if cfg["conn"]:
         x0, x1, hw, h = cfg["conn"]
@@ -78,7 +80,7 @@ def pcb(cfg):
     return b
 
 
-def bottom(cfg):
+def bottom():
     body = box(X_OPEN, X_STOP, -D_WIDTH / 2, D_WIDTH / 2, 0, N_PCB_Z)
     body = body.faces("<X").edges("<Z").chamfer(L_CHAMFER)
     # latch detent: triangle, flat (shoulder) facing the front, both faces eased so the
@@ -87,18 +89,16 @@ def bottom(cfg):
                                          (X_LATCH - AB_BOSS, 0)]).close()
            .extrude(-Z_BOSS).faces("<Z").chamfer(Z_BOSS * 0.6))
     body = body.union(tri)
-    for x in cfg["screw_x"]:
+    for x in SCREW_X:
         body = body.cut(cq.Workplane("XY").circle(SCREW_D / 2).extrude(N_PCB_Z).translate((x, 0, 0)))
         body = body.cut(cq.Workplane("XY").polygon(6, NUT_AF / 0.866025).extrude(NUT_H).translate((x, 0, 0)))
-    if cfg["pins"]:
-        x0, hw, depth = cfg["pins"]
-        body = body.cut(box(x0, X_STOP + 1, -hw, hw, N_PCB_Z - depth, N_PCB_Z + 1))
-    return body
+    x0, hw, depth = PINS
+    return body.cut(box(x0, X_STOP + 1, -hw, hw, N_PCB_Z - depth, N_PCB_Z + 1))
 
 
-def top(cfg):
-    inner = D_WIDTH / 2 - cfg["wall"]
-    side = cfg["lip_side"]
+def top():
+    inner = D_WIDTH / 2 - WALL
+    side = LIP_SIDE
     ceil = C_HEIGHT - ROOF
     s = box(X_REAR, X_STOP, -D_WIDTH / 2, D_WIDTH / 2, N_PCB_Z, C_HEIGHT)
     s = s.faces(">Z").edges("<X").chamfer(0.6)
@@ -113,45 +113,46 @@ def top(cfg):
     lip = box(X_STOP, X_STOP + LIP_T, -D_WIDTH / 2 - side, D_WIDTH / 2 + side, N_PCB_Z, C_HEIGHT + LIP_H)
     s = s.union(lip.cut(box(X_STOP - 1, X_STOP + LIP_T + 1, -inner, inner, N_PCB_Z - 1, ceil)))
     # pad under the roof that keeps the connector end of the PCB down
-    if cfg["conn"]:
-        x0, _, hw, h = cfg["conn"]
-        s = s.union(box(x0 + 0.5, X_STOP + LIP_T, -hw, hw, Z_PCB_TOP + h + 0.15, ceil + 0.1))
+    x0, hw, h = CONN
+    s = s.union(box(x0 + 0.5, X_STOP + LIP_T, -hw, hw, Z_PCB_TOP + h + 0.15, ceil + 0.1))
+    for sy in (-1, 1):
+        y0, y1 = sorted((sy * RIB_Y, sy * (inner + 0.1)))
+        s = s.union(box(RIB_X, X_STOP + LIP_T, y0, y1, Z_PCB_TOP + RIB_GAP, ceil + 0.1))
     # screw bosses clamp the PCB; counterbore for the screw head
-    for x in cfg["screw_x"]:
+    for x in SCREW_X:
         s = s.union(cq.Workplane("XY").circle(BOSS_D / 2).extrude(ceil - Z_PCB_TOP + 0.1).translate((x, 0, Z_PCB_TOP)))
         s = s.cut(cq.Workplane("XY").circle(SCREW_D / 2).extrude(C_HEIGHT).translate((x, 0, 0)))
         s = s.cut(cq.Workplane("XY").circle(HEAD_D / 2).extrude(HEAD_H + 1).translate((x, 0, C_HEIGHT - HEAD_H)))
     return s
 
 
-def build(name, cfg, out):
-    b, t, board = bottom(cfg), top(cfg), pcb(cfg)
-    assert t.intersect(b).val().Volume() < 1e-3, f"{name}: top/bottom interfere"
-    for part_name, part in (("top", t), ("bottom", b)):
-        vol = part.intersect(board).val().Volume()
-        assert vol < 1e-3, f"{name}: {part_name}/pcb interfere ({vol:.3f} mm3)"
-        assert part.solids().size() == 1, f"{name}: {part_name} is not one piece"
-    bb = t.union(b).val().BoundingBox()
-    print(f"{name}: shell {bb.xlen:.1f} x {bb.ylen:.1f} x {bb.zlen:.2f} mm, no interference")
-    cq.exporters.export(t, str(out / f"{name}_shell_top.step"))
-    cq.exporters.export(b, str(out / f"{name}_shell_bottom.step"))
-    # STLs in print orientation: top roof-down, bottom inner-face-down
-    cq.exporters.export(t.rotate((0, 0, 0), (1, 0, 0), 180), str(out / f"{name}_shell_top.stl"), tolerance=0.02)
-    cq.exporters.export(b.rotate((0, 0, 0), (1, 0, 0), 180), str(out / f"{name}_shell_bottom.stl"), tolerance=0.02)
-    asm = cq.Assembly()
-    asm.add(b, name="bottom", color=cq.Color(0.2, 0.2, 0.2))
-    asm.add(board, name="pcb", color=cq.Color(0.1, 0.5, 0.2))
-    asm.add(t, name="top", color=cq.Color(0.8, 0.8, 0.8))
-    asm.save(str(out / f"{name}_shell_assembly.step"))
-    cq.exporters.export(t.union(b).union(board), str(out / f"{name}_shell_assembly.svg"),
-                        opt=dict(projectionDir=(1, -1, 0.7), width=900, height=500, showAxes=False))
-
-
 def main():
     out = Path(__file__).parent / "out"
     out.mkdir(exist_ok=True)
+    b, t = bottom(), top()
+    assert t.intersect(b).val().Volume() < 1e-3, "top/bottom interfere"
+    for part_name, part in (("top", t), ("bottom", b)):
+        assert part.solids().size() == 1, f"{part_name} is not one piece"
+    bb = t.union(b).val().BoundingBox()
+    print(f"shell {bb.xlen:.1f} x {bb.ylen:.1f} x {bb.zlen:.2f} mm")
+    cq.exporters.export(t, str(out / "sfp_shell_top.step"))
+    cq.exporters.export(b, str(out / "sfp_shell_bottom.step"))
+    # STLs in print orientation: top roof-down, bottom inner-face-down
+    cq.exporters.export(t.rotate((0, 0, 0), (1, 0, 0), 180), str(out / "sfp_shell_top.stl"), tolerance=0.02)
+    cq.exporters.export(b.rotate((0, 0, 0), (1, 0, 0), 180), str(out / "sfp_shell_bottom.stl"), tolerance=0.02)
     for name, cfg in BOARDS.items():
-        build(name, cfg, out)
+        board = pcb(cfg)
+        for part_name, part in (("top", t), ("bottom", b)):
+            vol = part.intersect(board).val().Volume()
+            assert vol < 1e-3, f"{name}: {part_name}/pcb interfere ({vol:.3f} mm3)"
+        print(f"{name}: fits, no interference")
+        asm = cq.Assembly()
+        asm.add(b, name="bottom", color=cq.Color(0.2, 0.2, 0.2))
+        asm.add(board, name="pcb", color=cq.Color(0.1, 0.5, 0.2))
+        asm.add(t, name="top", color=cq.Color(0.8, 0.8, 0.8))
+        asm.save(str(out / f"{name}_assembly.step"))
+        cq.exporters.export(t.union(b).union(board), str(out / f"{name}_assembly.svg"),
+                            opt=dict(projectionDir=(1, -1, 0.7), width=900, height=500, showAxes=False))
 
 
 if __name__ == "__main__":
