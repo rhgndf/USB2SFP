@@ -126,7 +126,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -148,7 +148,29 @@
 				)
 			)
 		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e520e577-ee78-4058-8dbf-246608b9053c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_*")
 		(path "/7c55cd9a-05f7-42dd-91de-6306d73ba91a")
+		(sheetname "/")
+		(sheetfile "sfp2typec.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -211,6 +233,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/VBUS")
+			(pintype "passive")
 			(uuid "1b887bd4-35df-4551-af29-97e86de123b5")
 		)
 		(pad "2" smd roundrect
@@ -219,6 +242,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "542d9f3f-4b2b-440a-b71f-324685984f6a")
 		)
 		(embedded_fonts no)
@@ -266,7 +290,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/WCH_Jiangsu_Qin_Heng-CH9441P/C54300797"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -299,7 +323,30 @@
 				)
 			)
 		)
+		(property "MPN" "CH9441P"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bbb06425-dd19-4908-a3c3-2de4299b4e2d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/39b84c51-b56b-4c71-b4a4-c193f1a8b6fe")
+		(sheetname "/")
+		(sheetfile "sfp2typec.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "12" "11" "10" "9" "8" "7" "17" "15" "16" "1" "2" "3" "4" "5" "6"
+					"13" "14"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -652,6 +699,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/SSRX1_P")
+			(pinfunction "SSR1X_1")
+			(pintype "passive")
 			(uuid "6f9ce5b9-b50d-4ef3-afe0-7a3f3fe3de38")
 		)
 		(pad "2" smd roundrect
@@ -660,6 +709,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/SSRX1_N")
+			(pinfunction "SSR1Y_2")
+			(pintype "passive")
 			(uuid "d314fd28-5413-4735-af89-c81ba9a36da1")
 		)
 		(pad "3" smd roundrect
@@ -668,6 +719,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/MUX_TX2_N")
+			(pinfunction "SST2X_3")
+			(pintype "passive")
 			(uuid "3afee71f-dee7-4c91-b189-96ca8c1367e7")
 		)
 		(pad "4" smd roundrect
@@ -676,6 +729,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/MUX_TX2_P")
+			(pinfunction "SST2Y_4")
+			(pintype "passive")
 			(uuid "1d160fe5-e2e8-477b-8032-31c645f18252")
 		)
 		(pad "5" smd roundrect
@@ -684,6 +739,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/SSRX2_N")
+			(pinfunction "SSR2X_5")
+			(pintype "passive")
 			(uuid "bbbc5f54-5538-4c9e-8a52-a23f73d09c53")
 		)
 		(pad "6" smd roundrect
@@ -692,6 +749,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/SSRX2_P")
+			(pinfunction "SSR2Y_6")
+			(pintype "passive")
 			(uuid "70b53919-b07e-4a4d-848a-3b9ec744805e")
 		)
 		(pad "7" smd roundrect
@@ -700,6 +759,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/VDD")
+			(pinfunction "VDD_7")
+			(pintype "power_out")
 			(uuid "8ac65a51-2686-4226-9b79-473b17652096")
 		)
 		(pad "8" smd roundrect
@@ -708,6 +769,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/VBUS")
+			(pinfunction "VBUS_8")
+			(pintype "power_in")
 			(uuid "ee9ab1fb-5a55-47b3-b14c-82c53f7e95ff")
 		)
 		(pad "9" smd roundrect
@@ -716,6 +779,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/RD_N")
+			(pinfunction "SSRY_9")
+			(pintype "passive")
 			(uuid "d40124ce-d093-4801-8986-6ab5931ba891")
 		)
 		(pad "10" smd roundrect
@@ -724,6 +789,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/RD_P")
+			(pinfunction "SSRX_10")
+			(pintype "passive")
 			(uuid "66f190c5-35dc-4465-9788-4a58ea2eee75")
 		)
 		(pad "11" smd roundrect
@@ -732,6 +799,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/TD_P")
+			(pinfunction "SSTY_11")
+			(pintype "passive")
 			(uuid "803fafcf-e5be-46b4-8d7a-190722286e11")
 		)
 		(pad "12" smd roundrect
@@ -740,6 +809,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/TD_N")
+			(pinfunction "SSTX_12")
+			(pintype "passive")
 			(uuid "c5c865cb-b59c-4424-9d41-1e508c8cf6a0")
 		)
 		(pad "13" smd roundrect
@@ -748,6 +819,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CC1")
+			(pinfunction "CC1_13")
+			(pintype "passive")
 			(uuid "fdc60880-7839-48df-b5c4-8010ff045a2a")
 		)
 		(pad "14" smd roundrect
@@ -756,6 +829,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CC2")
+			(pinfunction "CC2_14")
+			(pintype "passive")
 			(uuid "f77028f8-d684-42b3-8c12-b9e955b79b4a")
 		)
 		(pad "15" smd roundrect
@@ -764,6 +839,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/MUX_TX1_P")
+			(pinfunction "SST1X_15")
+			(pintype "passive")
 			(uuid "2a3f4fef-af1a-420e-a545-bc6c87d93b5b")
 		)
 		(pad "16" smd roundrect
@@ -772,6 +849,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/MUX_TX1_N")
+			(pinfunction "SST1Y_16")
+			(pintype "passive")
 			(uuid "38f25c99-748e-4b38-95b7-32ad6f93dca1")
 		)
 		(pad "17" smd rect
@@ -779,6 +858,8 @@
 			(size 1.8 1.8)
 			(layers "F.Cu" "F.Mask")
 			(net "GND")
+			(pinfunction "GND_17")
+			(pintype "power_in")
 			(uuid "fefc856d-f20f-4621-bb4a-7508f27b5b4f")
 		)
 		(embedded_fonts no)
@@ -837,7 +918,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -859,7 +940,29 @@
 				)
 			)
 		)
+		(property "MPN" "PESD0402-05-GK"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4eaee7a1-d622-4d0d-9013-b9ac597c5cb1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/4c2136ea-0302-494e-87f6-07780d3ed7de")
+		(sheetname "/")
+		(sheetfile "sfp2typec.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -933,6 +1036,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "A1_1")
+			(pintype "passive")
 			(uuid "b37c325f-2429-402a-8e4d-01e198771d9d")
 		)
 		(pad "2" smd roundrect
@@ -941,6 +1046,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/SSTX2_N")
+			(pinfunction "A2_2")
+			(pintype "passive")
 			(uuid "5e2251ec-a3d0-41d2-b859-342caf93b7ed")
 		)
 		(embedded_fonts no)
@@ -999,7 +1106,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1021,7 +1128,29 @@
 				)
 			)
 		)
+		(property "MPN" "PESD0402-05-GK"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9a04a8e1-e273-4d8d-85d4-802567471292")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/12d82160-2662-4b00-928e-893ae70dd402")
+		(sheetname "/")
+		(sheetfile "sfp2typec.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -1095,6 +1224,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "A1_1")
+			(pintype "passive")
 			(uuid "d15e8eb6-0a25-4411-a2a8-f9096382f2c6")
 		)
 		(pad "2" smd roundrect
@@ -1103,6 +1234,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/SSRX2_N")
+			(pinfunction "A2_2")
+			(pintype "passive")
 			(uuid "6d5702e0-a765-425d-814a-26a817867147")
 		)
 		(embedded_fonts no)
@@ -1161,7 +1294,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -1183,7 +1316,29 @@
 				)
 			)
 		)
+		(property "MPN" "0402WGF5101TCE"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "06c336ba-e905-434e-9abc-52e38d843856")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/dfefb672-6565-4a30-814a-e6f5bf34317e")
+		(sheetname "/")
+		(sheetfile "sfp2typec.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1246,6 +1401,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CC2")
+			(pintype "passive")
 			(uuid "1b3a740f-cc6b-441b-b8ba-9f54302ca72a")
 		)
 		(pad "2" smd roundrect
@@ -1254,6 +1410,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "1c0fb569-3063-47b8-9913-1c5f63c2ee7f")
 		)
 		(embedded_fonts no)
@@ -1312,7 +1469,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -1334,7 +1491,29 @@
 				)
 			)
 		)
+		(property "MPN" "PESD0402-05-GK"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3da731fc-37f5-4146-b961-160ea40d3bf1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/f7ad45a5-16eb-4ee9-8c2c-35d27014f131")
+		(sheetname "/")
+		(sheetfile "sfp2typec.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -1408,6 +1587,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "A1_1")
+			(pintype "passive")
 			(uuid "d5cbd62e-df80-43e7-a8bf-8867bf89fbab")
 		)
 		(pad "2" smd roundrect
@@ -1416,6 +1597,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/SSTX1_N")
+			(pinfunction "A2_2")
+			(pintype "passive")
 			(uuid "b307c258-162a-4010-bac0-cd9ea00d3681")
 		)
 		(embedded_fonts no)
@@ -1474,7 +1657,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -1496,7 +1679,29 @@
 				)
 			)
 		)
+		(property "MPN" "0402WGF5101TCE"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d99d2db4-9d48-4d82-a3db-506a7be9bbe2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/ba630b90-8071-43b4-9cba-0cd42cb2f1da")
+		(sheetname "/")
+		(sheetfile "sfp2typec.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1559,6 +1764,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CC1")
+			(pintype "passive")
 			(uuid "7cfc390b-29ab-4726-9f18-c8a4fd0e7b1f")
 		)
 		(pad "2" smd roundrect
@@ -1567,6 +1773,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "6e827bbb-2bfc-4d47-b316-5a55286e51a2")
 		)
 		(embedded_fonts no)
@@ -1782,7 +1989,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1804,7 +2011,29 @@
 				)
 			)
 		)
+		(property "MPN" "PESD0402-05-GK"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "42fbdaf3-fca7-4216-b97f-2182cded15f6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/59c342d3-8ed5-4301-9c1e-2d65ad19500e")
+		(sheetname "/")
+		(sheetfile "sfp2typec.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -1878,6 +2107,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "A1_1")
+			(pintype "passive")
 			(uuid "1866a820-f671-413e-8c1a-c99d3e40b56f")
 		)
 		(pad "2" smd roundrect
@@ -1886,6 +2117,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/USB_D_N")
+			(pinfunction "A2_2")
+			(pintype "passive")
 			(uuid "bebee144-a291-4809-b134-2399d41a7de0")
 		)
 		(embedded_fonts no)
@@ -1944,7 +2177,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1966,7 +2199,29 @@
 				)
 			)
 		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f550e26c-2aec-48a2-ba79-1fa190993ebf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_*")
 		(path "/377d492a-96c7-44ea-8115-5ff93fcc11bf")
+		(sheetname "/")
+		(sheetfile "sfp2typec.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2029,6 +2284,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/MUX_TX2_N")
+			(pintype "passive")
 			(uuid "d47942a2-3fef-4262-b0b9-7a275e2d217d")
 		)
 		(pad "2" smd roundrect
@@ -2037,6 +2293,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/SSTX2_N")
+			(pintype "passive")
 			(uuid "92c59ee0-ac8c-4e74-b828-f9d00adb0ab0")
 		)
 		(embedded_fonts no)
@@ -2109,14 +2366,14 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/c9fffddf-4476-47c9-b164-fef212f0885a")
 		(sheetname "/")
-		(sheetfile "USB2SFP.kicad_sch")
+		(sheetfile "sfp2typec.kicad_sch")
 		(units
 			(unit
 				(name "A")
 				(pins)
 			)
 		)
-		(attr exclude_from_pos_files exclude_from_bom)
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -2218,14 +2475,14 @@
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/b5bbfc0a-b584-4bdb-aa79-cca0cac18805")
 		(sheetname "/")
-		(sheetfile "USB2SFP.kicad_sch")
+		(sheetfile "sfp2typec.kicad_sch")
 		(units
 			(unit
 				(name "A")
 				(pins "1" "2")
 			)
 		)
-		(attr exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
+		(attr exclude_from_bom allow_soldermask_bridges)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -0.15 -0.75)
@@ -2381,7 +2638,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -2403,7 +2660,29 @@
 				)
 			)
 		)
+		(property "MPN" "PESD0402-05-GK"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "53140ebc-c020-4b11-96d5-514a430e8068")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/dc569767-e4d6-4038-9c07-8d6e5d342c58")
+		(sheetname "/")
+		(sheetfile "sfp2typec.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -2477,6 +2756,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "A1_1")
+			(pintype "passive")
 			(uuid "f06112e0-c7fb-4ac2-9156-aefa0b6b449a")
 		)
 		(pad "2" smd roundrect
@@ -2485,6 +2766,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/SSRX1_N")
+			(pinfunction "A2_2")
+			(pintype "passive")
 			(uuid "c45c51ce-8f9e-42ca-9f5c-35ec6735eaa1")
 		)
 		(embedded_fonts no)
@@ -2582,7 +2865,7 @@
 		)
 		(path "/dc6cd553-f787-4f1b-9441-4a06b343708a")
 		(sheetname "/")
-		(sheetfile "USB2SFP.kicad_sch")
+		(sheetfile "sfp2typec.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2591,7 +2874,7 @@
 				)
 			)
 		)
-		(attr exclude_from_pos_files exclude_from_bom)
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start 0.25 -4.35)
@@ -2875,7 +3158,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2886,7 +3169,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/38c26058-40ed-4997-8aa8-b78cdc591d26")
+		(sheetname "/")
+		(sheetfile "sfp2typec.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2949,6 +3241,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/VDD")
+			(pintype "passive")
 			(uuid "07a6ea86-b87e-4654-8fc1-5b700857e09e")
 		)
 		(pad "2" smd roundrect
@@ -2957,6 +3250,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CC1")
+			(pintype "passive")
 			(uuid "5badd3e2-5d0d-40dc-9e31-195d3debc6d1")
 		)
 		(embedded_fonts no)
@@ -3055,7 +3349,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/9f64434a-3a8e-48ef-952e-2c8cc5ff1f8c")
 		(sheetname "/")
-		(sheetfile "USB2SFP.kicad_sch")
+		(sheetfile "sfp2typec.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3206,14 +3500,14 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/9ec9ee25-4761-4ee7-9428-484f94ab20ab")
 		(sheetname "/")
-		(sheetfile "USB2SFP.kicad_sch")
+		(sheetfile "sfp2typec.kicad_sch")
 		(units
 			(unit
 				(name "A")
 				(pins "1")
 			)
 		)
-		(attr exclude_from_pos_files exclude_from_bom)
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -3303,7 +3597,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -3325,7 +3619,29 @@
 				)
 			)
 		)
+		(property "MPN" "PESD0402-05-GK"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8743cad6-ff4d-4beb-a93b-33a5aa96b1ce")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/47752a90-d486-4d6c-93c8-b82ce96ee49c")
+		(sheetname "/")
+		(sheetfile "sfp2typec.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -3399,6 +3715,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "A1_1")
+			(pintype "passive")
 			(uuid "59c0c2e4-168e-48dd-adec-2e3aa6d4a77c")
 		)
 		(pad "2" smd roundrect
@@ -3407,6 +3725,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/SSTX2_P")
+			(pinfunction "A2_2")
+			(pintype "passive")
 			(uuid "d85fdeb7-3d3d-4510-bea8-84a07c664f42")
 		)
 		(embedded_fonts no)
@@ -3479,14 +3799,14 @@
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/b86b3ca7-f2d5-43db-a951-762a5a9c5529")
 		(sheetname "/")
-		(sheetfile "USB2SFP.kicad_sch")
+		(sheetfile "sfp2typec.kicad_sch")
 		(units
 			(unit
 				(name "A")
 				(pins "1" "2")
 			)
 		)
-		(attr exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
+		(attr exclude_from_bom allow_soldermask_bridges)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -0.15 -0.75)
@@ -3642,7 +3962,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3664,7 +3984,29 @@
 				)
 			)
 		)
+		(property "MPN" "PESD0402-05-GK"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6232bf12-a0a5-4b8d-9020-6c71d58d8dba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/64e305e8-bf0f-48cf-b280-c20f4e9591c9")
+		(sheetname "/")
+		(sheetfile "sfp2typec.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -3738,6 +4080,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "A1_1")
+			(pintype "passive")
 			(uuid "7c434a08-1fa5-4783-9680-0dbf7d403600")
 		)
 		(pad "2" smd roundrect
@@ -3746,6 +4090,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/SSTX1_P")
+			(pinfunction "A2_2")
+			(pintype "passive")
 			(uuid "e67c4dd8-8152-4af1-8752-0598684d9d4f")
 		)
 		(embedded_fonts no)
@@ -3804,7 +4150,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -3826,7 +4172,29 @@
 				)
 			)
 		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f8204a3b-86c2-4566-8e9f-543654bcd952")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_*")
 		(path "/2cb9bd18-cea0-430a-8276-8b4af11d5e51")
+		(sheetname "/")
+		(sheetfile "sfp2typec.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3889,6 +4257,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/VDD")
+			(pintype "passive")
 			(uuid "0884f3fe-f3cc-41b1-a0b9-78cb1cf69413")
 		)
 		(pad "2" smd roundrect
@@ -3897,6 +4266,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "dd3a7e00-8c7f-4e62-94a6-3501272c34e5")
 		)
 		(embedded_fonts no)
@@ -4008,7 +4378,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/1770dfac-4cf0-4827-b6f5-9a6937280a71")
 		(sheetname "/")
-		(sheetfile "USB2SFP.kicad_sch")
+		(sheetfile "sfp2typec.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4220,7 +4590,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402B472K500NT"
+		(property "MPN" "CL05B104KB54PNC"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4236,7 +4606,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/1dac6aa1-5599-4a45-a406-4fd24fffdc9e")
 		(sheetname "/")
-		(sheetfile "USB2SFP.kicad_sch")
+		(sheetfile "sfp2typec.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4373,7 +4743,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4384,7 +4754,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/aae32dcc-dbc2-4468-b3f0-b5cee26e62c9")
+		(sheetname "/")
+		(sheetfile "sfp2typec.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4447,6 +4826,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/VDD")
+			(pintype "passive")
 			(uuid "f9cae7a7-ce23-4373-83b1-817afa289acf")
 		)
 		(pad "2" smd roundrect
@@ -4455,6 +4835,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CC2")
+			(pintype "passive")
 			(uuid "46dddb9e-a1df-4758-804f-0bc2df3140a1")
 		)
 		(embedded_fonts no)
@@ -4527,14 +4908,14 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/816a9496-a0c2-4799-8509-e4cebf0e26a2")
 		(sheetname "/")
-		(sheetfile "USB2SFP.kicad_sch")
+		(sheetfile "sfp2typec.kicad_sch")
 		(units
 			(unit
 				(name "A")
 				(pins)
 			)
 		)
-		(attr exclude_from_pos_files exclude_from_bom)
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -4622,7 +5003,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4644,7 +5025,29 @@
 				)
 			)
 		)
+		(property "MPN" "PESD0402-05-GK"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aecfd157-77f0-45c5-9ff7-8e098c53c3e8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/bd1c2918-b91a-405a-80c7-36b7db13b5be")
+		(sheetname "/")
+		(sheetfile "sfp2typec.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -4718,6 +5121,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "A1_1")
+			(pintype "passive")
 			(uuid "5d69447c-3e85-48d7-82b3-6a8e354e7dc7")
 		)
 		(pad "2" smd roundrect
@@ -4726,6 +5131,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/USB_D_P")
+			(pinfunction "A2_2")
+			(pintype "passive")
 			(uuid "f0d9cd21-c6e2-4f1a-917c-5545b60ced35")
 		)
 		(embedded_fonts no)
@@ -4784,7 +5191,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4806,7 +5213,29 @@
 				)
 			)
 		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e052604a-210b-4a03-9984-9b4c124c5d7e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_*")
 		(path "/95330fac-b0df-425a-9634-fa04db7bf433")
+		(sheetname "/")
+		(sheetfile "sfp2typec.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4869,6 +5298,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/MUX_TX1_N")
+			(pintype "passive")
 			(uuid "b3065a89-d416-4c92-bfa7-d6be5a7b5d2f")
 		)
 		(pad "2" smd roundrect
@@ -4877,6 +5307,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/SSTX1_N")
+			(pintype "passive")
 			(uuid "4dfbcec2-41da-4a91-841e-eac19a494a37")
 		)
 		(embedded_fonts no)
@@ -4935,7 +5366,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -4957,7 +5388,29 @@
 				)
 			)
 		)
+		(property "MPN" "PESD0402-05-GK"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fd5344d9-a24e-4d36-8180-e4cbbd169362")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/bc0c33fd-7e3b-44d6-b8c4-5af81843d6b0")
+		(sheetname "/")
+		(sheetfile "sfp2typec.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -5031,6 +5484,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "A1_1")
+			(pintype "passive")
 			(uuid "f02525d3-d16b-4bfb-8343-fa1e1f44851c")
 		)
 		(pad "2" smd roundrect
@@ -5039,6 +5494,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/SSRX2_P")
+			(pinfunction "A2_2")
+			(pintype "passive")
 			(uuid "95a7e52e-6b02-4cbf-9606-702b1cd73ded")
 		)
 		(embedded_fonts no)
@@ -5097,7 +5554,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5119,7 +5576,29 @@
 				)
 			)
 		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e2e1b740-f391-4fb1-a049-044dece991d6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_*")
 		(path "/132024f5-e6cc-4f45-8d47-a27ef8b796d3")
+		(sheetname "/")
+		(sheetfile "sfp2typec.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5182,6 +5661,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/MUX_TX1_P")
+			(pintype "passive")
 			(uuid "0876c47b-bbeb-4649-b36b-931d808bb50e")
 		)
 		(pad "2" smd roundrect
@@ -5190,6 +5670,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/SSTX1_P")
+			(pintype "passive")
 			(uuid "bfd82bf9-477e-4b6b-a07f-477f45c3975f")
 		)
 		(embedded_fonts no)
@@ -5236,7 +5717,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5247,7 +5728,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "USB Full-Featured Type-C Receptacle connector"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5269,7 +5750,31 @@
 				)
 			)
 		)
+		(property "MPN" "HYCW351-USBC24-115B"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "db151ce9-396c-4e31-b75b-38659c09572b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "USB*C*Receptacle*")
 		(path "/d5c70c19-8869-4f57-8dce-7cf1db145fe2")
+		(sheetname "/")
+		(sheetfile "sfp2typec.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "SH" "B1" "A12" "B12" "A1" "A4" "A9" "B4" "B9" "A5" "B5" "A7" "B7"
+					"A6" "B6" "B10" "B11" "A3" "A2" "A10" "A11" "B3" "B2" "A8" "B8"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5378,6 +5883,8 @@
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
+			(pinfunction "GND_A1")
+			(pintype "passive")
 			(uuid "9f021885-85d2-486b-b031-f7681b402937")
 		)
 		(pad "A2" smd rect
@@ -5385,6 +5892,8 @@
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/SSTX1_P")
+			(pinfunction "TX1+_A2")
+			(pintype "bidirectional")
 			(uuid "48558468-8e4c-44b7-bf48-f5b731178bab")
 		)
 		(pad "A3" smd rect
@@ -5392,6 +5901,8 @@
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/SSTX1_N")
+			(pinfunction "TX1-_A3")
+			(pintype "bidirectional")
 			(uuid "9a7fd146-062b-4b45-9a8f-ecd78cf5cf06")
 		)
 		(pad "A4" smd rect
@@ -5399,6 +5910,8 @@
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/VBUS")
+			(pinfunction "VBUS_A4")
+			(pintype "passive")
 			(uuid "7da082da-88f9-4bc6-ac7d-ff7640162b1a")
 		)
 		(pad "A5" smd rect
@@ -5406,6 +5919,8 @@
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/CC1")
+			(pinfunction "CC1_A5")
+			(pintype "bidirectional")
 			(uuid "7ba28c47-5297-43db-8e76-c970c3c2614e")
 		)
 		(pad "A6" smd rect
@@ -5413,6 +5928,8 @@
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/USB_D_P")
+			(pinfunction "D+_A6")
+			(pintype "bidirectional")
 			(uuid "62a2145b-477d-410a-939b-ba929a6ddb45")
 		)
 		(pad "A7" smd rect
@@ -5420,6 +5937,8 @@
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/USB_D_N")
+			(pinfunction "D-_A7")
+			(pintype "bidirectional")
 			(uuid "36355706-6dfd-4e22-8ec1-432ff6305923")
 		)
 		(pad "A8" smd rect
@@ -5427,6 +5946,8 @@
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(J2-SBU1-PadA8)")
+			(pinfunction "SBU1_A8")
+			(pintype "bidirectional+no_connect")
 			(uuid "08cc5b6c-b32d-4979-908f-ee8df842ec57")
 		)
 		(pad "A9" smd rect
@@ -5434,6 +5955,8 @@
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/VBUS")
+			(pinfunction "VBUS_A9")
+			(pintype "passive")
 			(uuid "e26500c2-4650-4285-bb4e-0d13d44fa325")
 		)
 		(pad "A10" smd rect
@@ -5441,6 +5964,8 @@
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/SSRX2_N")
+			(pinfunction "RX2-_A10")
+			(pintype "bidirectional")
 			(uuid "cb977adf-79d3-4102-bde9-662cafd53606")
 		)
 		(pad "A11" smd rect
@@ -5448,6 +5973,8 @@
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/SSRX2_P")
+			(pinfunction "RX2+_A11")
+			(pintype "bidirectional")
 			(uuid "5123516c-622f-49e5-83d6-d127cc8f7e01")
 		)
 		(pad "A12" smd rect
@@ -5455,6 +5982,8 @@
 			(size 0.3 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
+			(pinfunction "GND_A12")
+			(pintype "passive")
 			(uuid "95a9baac-8298-4155-9a0d-1a7f6f78c223")
 		)
 		(pad "B1" thru_hole circle
@@ -5464,6 +5993,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
+			(pinfunction "GND_B1")
+			(pintype "passive")
 			(uuid "d7196151-d488-496c-8732-6f383f3870a2")
 		)
 		(pad "B2" thru_hole circle
@@ -5473,6 +6004,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/SSTX2_P")
+			(pinfunction "TX2+_B2")
+			(pintype "bidirectional")
 			(uuid "1017370a-f9f2-4119-99da-8ab368cc518d")
 		)
 		(pad "B3" thru_hole circle
@@ -5482,6 +6015,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/SSTX2_N")
+			(pinfunction "TX2-_B3")
+			(pintype "bidirectional")
 			(uuid "e4c19fd2-74cf-4b17-bd33-825f5f6258a1")
 		)
 		(pad "B4" thru_hole circle
@@ -5491,6 +6026,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/VBUS")
+			(pinfunction "VBUS_B4")
+			(pintype "passive")
 			(uuid "eba28138-77f2-4926-b0d9-5d88b254716d")
 		)
 		(pad "B5" thru_hole circle
@@ -5500,6 +6037,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/CC2")
+			(pinfunction "CC2_B5")
+			(pintype "bidirectional")
 			(uuid "15cb6d08-e66b-4e23-aacf-0016c9d20884")
 		)
 		(pad "B6" thru_hole circle
@@ -5509,6 +6048,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/USB_D_P")
+			(pinfunction "D+_B6")
+			(pintype "bidirectional")
 			(uuid "584e2ddf-a0eb-43b2-b030-4f3d627b41be")
 		)
 		(pad "B7" thru_hole circle
@@ -5518,6 +6059,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/USB_D_N")
+			(pinfunction "D-_B7")
+			(pintype "bidirectional")
 			(uuid "e2e6b265-3950-42cf-aa91-01f4c518bb39")
 		)
 		(pad "B8" thru_hole circle
@@ -5527,6 +6070,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J2-SBU2-PadB8)")
+			(pinfunction "SBU2_B8")
+			(pintype "bidirectional+no_connect")
 			(uuid "78afa758-a89f-497b-bc7c-6586f08b6d6d")
 		)
 		(pad "B9" thru_hole circle
@@ -5536,6 +6081,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/VBUS")
+			(pinfunction "VBUS_B9")
+			(pintype "passive")
 			(uuid "18aecc50-b8c6-445a-bc94-cd37f137fe5b")
 		)
 		(pad "B10" thru_hole circle
@@ -5545,6 +6092,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/SSRX1_N")
+			(pinfunction "RX1-_B10")
+			(pintype "bidirectional")
 			(uuid "4530a4fd-aab8-4ac2-914d-105d786ba5f7")
 		)
 		(pad "B11" thru_hole circle
@@ -5554,6 +6103,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/SSRX1_P")
+			(pinfunction "RX1+_B11")
+			(pintype "bidirectional")
 			(uuid "494bb57c-3104-49b9-891d-21d1b2754f66")
 		)
 		(pad "B12" thru_hole circle
@@ -5563,6 +6114,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
+			(pinfunction "GND_B12")
+			(pintype "passive")
 			(uuid "089c7ea1-4a55-42a2-ba81-8323929e45c7")
 		)
 		(pad "SH" thru_hole circle
@@ -5572,6 +6125,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/SHIELD")
+			(pinfunction "SHIELD_SH")
+			(pintype "passive")
 			(uuid "355ca220-afe6-4d5f-ac76-313a616db1af")
 		)
 		(pad "SH" thru_hole circle
@@ -5581,6 +6136,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/SHIELD")
+			(pinfunction "SHIELD_SH")
+			(pintype "passive")
 			(uuid "64e35019-35c0-4f09-8f6e-2985df31e8ea")
 		)
 		(pad "SH" thru_hole circle
@@ -5590,6 +6147,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/SHIELD")
+			(pinfunction "SHIELD_SH")
+			(pintype "passive")
 			(uuid "e14c6ced-212d-43bd-ba99-f2f29b658294")
 		)
 		(pad "SH" thru_hole circle
@@ -5599,6 +6158,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/SHIELD")
+			(pinfunction "SHIELD_SH")
+			(pintype "passive")
 			(uuid "515da64e-b78b-404a-b1a4-a6385ba9289e")
 		)
 		(embedded_fonts no)
@@ -5657,7 +6218,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5679,7 +6240,29 @@
 				)
 			)
 		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4f1a0ee0-348b-42e4-879e-92aab2631434")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_*")
 		(path "/da61eb9d-8d45-476d-acb3-c1edbd3ac348")
+		(sheetname "/")
+		(sheetfile "sfp2typec.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5742,6 +6325,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/MUX_TX2_P")
+			(pintype "passive")
 			(uuid "8310685b-e22f-46b7-9d18-778abf90e5d8")
 		)
 		(pad "2" smd roundrect
@@ -5750,6 +6334,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/SSTX2_P")
+			(pintype "passive")
 			(uuid "ec4df30c-3917-492d-973f-7e922a61031a")
 		)
 		(embedded_fonts no)
@@ -5808,7 +6393,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5830,7 +6415,29 @@
 				)
 			)
 		)
+		(property "MPN" "PESD0402-05-GK"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f19b311c-291a-4245-ae4a-b10c622211be")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/f9bfbc0e-14f7-42aa-b3ad-24b97b8e0f22")
+		(sheetname "/")
+		(sheetfile "sfp2typec.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -5904,6 +6511,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "A1_1")
+			(pintype "passive")
 			(uuid "d61c9025-1b8e-45ab-b0a0-a4e2569d919f")
 		)
 		(pad "2" smd roundrect
@@ -5912,6 +6521,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CC1")
+			(pinfunction "A2_2")
+			(pintype "passive")
 			(uuid "e9506d4a-c92d-4ffc-9948-79355d2ed722")
 		)
 		(embedded_fonts no)
@@ -5970,7 +6581,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5992,7 +6603,29 @@
 				)
 			)
 		)
+		(property "MPN" "PESD0402-05-GK"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ab001113-1894-4305-8d8e-ed7636199626")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/93af1824-72f1-4af0-9ae7-15cd995bc3bd")
+		(sheetname "/")
+		(sheetfile "sfp2typec.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -6066,6 +6699,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "A1_1")
+			(pintype "passive")
 			(uuid "f32eda32-c636-495b-889b-255233db3462")
 		)
 		(pad "2" smd roundrect
@@ -6074,6 +6709,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CC2")
+			(pinfunction "A2_2")
+			(pintype "passive")
 			(uuid "195c4061-00f8-46b9-9548-0cb4831648d6")
 		)
 		(embedded_fonts no)
@@ -6143,7 +6780,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C11702"
+		(property "LCSC" "C25905"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6156,7 +6793,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1001TCE"
+		(property "MPN" "0402WGF5101TCE"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6172,7 +6809,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/e5c35eca-7f2e-4512-b720-4fe18a2643c2")
 		(sheetname "/")
-		(sheetfile "USB2SFP.kicad_sch")
+		(sheetfile "sfp2typec.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6309,7 +6946,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6331,7 +6968,29 @@
 				)
 			)
 		)
+		(property "MPN" "PESD0402-05-GK"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5c913aab-da55-4d57-91d0-8a06202f3ab4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/df2268f4-596c-4c93-a75a-86f5b5feadac")
+		(sheetname "/")
+		(sheetfile "sfp2typec.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -6405,6 +7064,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "A1_1")
+			(pintype "passive")
 			(uuid "e97946b5-ed96-49cb-aa5c-c688f0ef7ada")
 		)
 		(pad "2" smd roundrect
@@ -6413,6 +7074,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/SSRX1_P")
+			(pinfunction "A2_2")
+			(pintype "passive")
 			(uuid "914d355d-7b9f-4687-a087-00074dee2946")
 		)
 		(embedded_fonts no)
