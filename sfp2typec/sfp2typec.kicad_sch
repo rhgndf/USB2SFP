@@ -5760,7 +5760,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7nF"
+		(property "Value" "100nF 50V"
 			(at 322.58 154.94 0)
 			(effects
 				(font
@@ -5796,7 +5796,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1538"
+		(property "LCSC" "C307331"
 			(at 320.04 153.67 0)
 			(hide yes)
 			(effects
@@ -5805,7 +5805,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402B472K500NT"
+		(property "MPN" "CL05B104KB54PNC"
 			(at 320.04 153.67 0)
 			(hide yes)
 			(effects

@@ -4172,7 +4172,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7nF"
+		(property "Value" "100nF 50V"
 			(at 0 1.16 180)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -4207,7 +4207,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1538"
+		(property "LCSC" "C307331"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6108,7 +6108,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "5.1k"
 			(at 0 1.17 180)
 			(unlocked yes)
 			(layer "F.SilkS")
