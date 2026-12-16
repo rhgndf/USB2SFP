@@ -1,0 +1,8 @@
+(version 1)
+
+# J2's pins are only 0.8 mm apart. 0.70 mm pads give JLCPCB's minimum 0.15 mm ring and leave 0.106 mm between pads
+# (their limits: 0.09 mm copper gap, 0.10 mm solder mask bridge). Everything else keeps the 0.15 mm rule.
+(rule "J2 pin field"
+	(condition "A.memberOfFootprint('J2') && A.Type == 'Pad' && B.Type != 'Zone'")
+	(constraint clearance (min 0.1mm))
+)
