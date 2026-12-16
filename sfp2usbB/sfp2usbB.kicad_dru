@@ -1,0 +1,8 @@
+(version 1)
+
+# J2 (Type-B) and J4 + R3-R6 (Micro-B) are alternative builds on the same spot: only one set is ever fitted.
+(rule "J2 or J4 + R3-R6, never both"
+	(condition "A.Reference == 'J2' && (B.Reference == 'J4' || B.Reference == 'R3' || B.Reference == 'R4' || B.Reference == 'R5' || B.Reference == 'R6')")
+	(constraint courtyard_clearance (min 0mm))
+	(severity ignore)
+)
