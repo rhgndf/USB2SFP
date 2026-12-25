@@ -5261,7 +5261,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
+		(property "Footprint" "USB2SFP:D_0402_1005Metric"
 			(at 116.84 132.08 0)
 			(hide yes)
 			(effects
@@ -5340,7 +5340,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
+		(property "Footprint" "USB2SFP:D_0402_1005Metric"
 			(at 127 132.08 0)
 			(hide yes)
 			(effects
@@ -5419,7 +5419,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
+		(property "Footprint" "USB2SFP:D_0402_1005Metric"
 			(at 137.16 132.08 0)
 			(hide yes)
 			(effects
@@ -5498,7 +5498,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
+		(property "Footprint" "USB2SFP:D_0402_1005Metric"
 			(at 147.32 132.08 0)
 			(hide yes)
 			(effects
@@ -5577,7 +5577,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
+		(property "Footprint" "USB2SFP:D_0402_1005Metric"
 			(at 157.48 132.08 0)
 			(hide yes)
 			(effects
@@ -5656,7 +5656,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
+		(property "Footprint" "USB2SFP:D_0402_1005Metric"
 			(at 167.64 132.08 0)
 			(hide yes)
 			(effects

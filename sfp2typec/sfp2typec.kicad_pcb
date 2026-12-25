@@ -258,7 +258,7 @@
 			)
 		)
 	)
-	(footprint "Package_DFN_QFN:WCH_QFN-16-1EP_3x3mm_P0.5mm_EP1.8x1.8mm"
+	(footprint "USB2SFP:WCH_QFN-16-1EP_3x3mm_P0.5mm_EP1.8x1.8mm"
 		(layer "F.Cu")
 		(uuid "0ad00ae1-0d7f-4677-80b7-c839df21cf61")
 		(at 129.3 80 180)
@@ -863,7 +863,7 @@
 			(uuid "fefc856d-f20f-4621-bb4a-7508f27b5b4f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/WCH_QFN-16-1EP_3x3mm_P0.5mm_EP1.8x1.8mm.step"
+		(model "${KIPRJMOD}/../lib/USB2SFP.3dshapes/VQFN-16_L3.0-W3.0-H1.0-P0.50.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -875,7 +875,7 @@
 			)
 		)
 	)
-	(footprint "Diode_SMD:D_0402_1005Metric"
+	(footprint "USB2SFP:D_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "14576bee-b040-4837-a6d8-e0ae36f5ba4c")
 		(at 135.45 79.68 90)
@@ -1051,7 +1051,7 @@
 			(uuid "5e2251ec-a3d0-41d2-b859-342caf93b7ed")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../lib/USB2SFP.3dshapes/D0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1063,7 +1063,7 @@
 			)
 		)
 	)
-	(footprint "Diode_SMD:D_0402_1005Metric"
+	(footprint "USB2SFP:D_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "23590837-24b2-4614-be2b-7eb48703e30b")
 		(at 137.3 77.46 90)
@@ -1239,7 +1239,7 @@
 			(uuid "6d5702e0-a765-425d-814a-26a817867147")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../lib/USB2SFP.3dshapes/D0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1426,7 +1426,7 @@
 			)
 		)
 	)
-	(footprint "Diode_SMD:D_0402_1005Metric"
+	(footprint "USB2SFP:D_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "363353bb-11b6-42fa-9b8e-879b355fa87b")
 		(at 137.6 82.54 -90)
@@ -1602,7 +1602,7 @@
 			(uuid "b307c258-162a-4010-bac0-cd9ea00d3681")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../lib/USB2SFP.3dshapes/D0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1946,7 +1946,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Diode_SMD:D_0402_1005Metric"
+	(footprint "USB2SFP:D_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "39d43ff7-6f39-419c-9693-9473c751c1f0")
 		(at 138.8 80)
@@ -2122,7 +2122,7 @@
 			(uuid "bebee144-a291-4809-b134-2399d41a7de0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../lib/USB2SFP.3dshapes/D0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2595,7 +2595,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Diode_SMD:D_0402_1005Metric"
+	(footprint "USB2SFP:D_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "4ae8fa00-74e2-4a5a-99e7-529a87ecd2c6")
 		(at 134.45 80.32 -90)
@@ -2771,7 +2771,7 @@
 			(uuid "c45c51ce-8f9e-42ca-9f5c-35ec6735eaa1")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../lib/USB2SFP.3dshapes/D0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3554,7 +3554,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Diode_SMD:D_0402_1005Metric"
+	(footprint "USB2SFP:D_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "75e4bf35-cafa-4b96-a2a2-cfa48355fe17")
 		(at 135.45 77.82 -90)
@@ -3730,7 +3730,7 @@
 			(uuid "d85fdeb7-3d3d-4510-bea8-84a07c664f42")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../lib/USB2SFP.3dshapes/D0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3919,7 +3919,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Diode_SMD:D_0402_1005Metric"
+	(footprint "USB2SFP:D_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "a1c4a33e-2301-4021-a2b6-8b35043ca9ea")
 		(at 137.6 84.4 90)
@@ -4095,7 +4095,7 @@
 			(uuid "e67c4dd8-8152-4af1-8752-0598684d9d4f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../lib/USB2SFP.3dshapes/D0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4960,7 +4960,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Diode_SMD:D_0402_1005Metric"
+	(footprint "USB2SFP:D_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "c1f2e983-2bb0-4e5b-ac05-984c78817dad")
 		(at 138.8 79.06)
@@ -5136,7 +5136,7 @@
 			(uuid "f0d9cd21-c6e2-4f1a-917c-5545b60ced35")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../lib/USB2SFP.3dshapes/D0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5323,7 +5323,7 @@
 			)
 		)
 	)
-	(footprint "Diode_SMD:D_0402_1005Metric"
+	(footprint "USB2SFP:D_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "c4a2b4e2-8c29-46c6-97fa-99fd919c7ea4")
 		(at 137.3 75.6 -90)
@@ -5499,7 +5499,7 @@
 			(uuid "95a7e52e-6b02-4cbf-9606-702b1cd73ded")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../lib/USB2SFP.3dshapes/D0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6350,7 +6350,7 @@
 			)
 		)
 	)
-	(footprint "Diode_SMD:D_0402_1005Metric"
+	(footprint "USB2SFP:D_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "e2f0ec5f-fe62-4abd-bb2b-231aa9b47e9b")
 		(at 138.8 80.94)
@@ -6526,7 +6526,7 @@
 			(uuid "e9506d4a-c92d-4ffc-9948-79355d2ed722")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../lib/USB2SFP.3dshapes/D0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6538,7 +6538,7 @@
 			)
 		)
 	)
-	(footprint "Diode_SMD:D_0402_1005Metric"
+	(footprint "USB2SFP:D_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "e8a53aa6-b83f-4a14-9cf1-abbd142cdee9")
 		(at 135.5 84.75)
@@ -6714,7 +6714,7 @@
 			(uuid "195c4061-00f8-46b9-9548-0cb4831648d6")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../lib/USB2SFP.3dshapes/D0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6903,7 +6903,7 @@
 			)
 		)
 	)
-	(footprint "Diode_SMD:D_0402_1005Metric"
+	(footprint "USB2SFP:D_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "f3c595a2-13bc-438f-9b92-0e8b56c4e4dd")
 		(at 134.45 82.18 90)
@@ -7079,7 +7079,7 @@
 			(uuid "914d355d-7b9f-4687-a087-00074dee2946")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../lib/USB2SFP.3dshapes/D0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 0 0)
 			)
